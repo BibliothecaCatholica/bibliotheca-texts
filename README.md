@@ -46,7 +46,7 @@ Do not rename a published file; readers and citations point at those paths. Reti
 
 ## Publishing an export
 
-The authoritative catalog, reader, and export tool remain in https://github.com/BibliothecaCatholica/bibliotheca-catholica. Organization agents start with the private `bibliotheca-ops` README before coordinating an export. Identify the upstream source commit and the export PR in the private handoff, and tie review to the PR head SHA. To refresh this checkout, run
+The authoritative catalog, reader, and export tool remain in https://github.com/BibliothecaCatholica/bibliotheca-catholica. To refresh this checkout, run
 
 ```sh
 python3 tools/build_text_archive.py --output /absolute/path/to/bibliotheca-texts

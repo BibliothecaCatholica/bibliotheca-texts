@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "origin": "https://texts.bibliothecacatholica.com",
-  "sourceCommit": "e2bbd116c1535321577b305a823391ca70a31799",
-  "totalBytes": 77921322,
+  "sourceCommit": "b4fba700d4a1270aa9bb03c4f417e114f8114212",
+  "totalBytes": 78478696,
   "documents": [
     {
       "workId": "confessions",
@@ -2933,11 +2933,29 @@
     },
     {
       "workId": "walsh-high-points-medieval-culture",
+      "editionId": "ia-highpointsofmedi00wals-r2",
+      "title": "High Points of Medieval Culture",
+      "author": "James J. Walsh",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (Milwaukee: The Bruce Publishing Company, 1937), corrected",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/highpointsofmedi00wals",
+      "checked": "2026-11-23",
+      "bytes": 557374,
+      "sha256": "35ef3042e251664645fd0bd723941d2d538f1c50ca41631f42232b283591d789",
+      "file": "texts/ia-highpointsofmedi00wals-r2.txt",
+      "provenance": "provenance/ia-highpointsofmedi00wals-r2.json",
+      "read": "https://bibliothecacatholica.com/#/read/walsh-high-points-medieval-culture/ia-highpointsofmedi00wals-r2",
+      "details": "https://bibliothecacatholica.com/work/walsh-high-points-medieval-culture/"
+    },
+    {
+      "workId": "walsh-high-points-medieval-culture",
       "editionId": "ia-highpointsofmedi00wals",
       "title": "High Points of Medieval Culture",
       "author": "James J. Walsh",
       "language": "English",
-      "edition": "Transcription of the Internet Archive scan (Milwaukee: The Bruce Publishing Company, 1937)",
+      "edition": "Transcription of the Internet Archive scan (Milwaukee: The Bruce Publishing Company, 1937) (retired; replaced by the corrected edition)",
       "contributors": [],
       "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
       "source": "https://archive.org/details/highpointsofmedi00wals",
