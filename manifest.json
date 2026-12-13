@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "origin": "https://texts.bibliothecacatholica.com",
-  "sourceCommit": "bf40338a789dd4eb5b6f94810cb4ac6308833770",
-  "totalBytes": 86167166,
+  "sourceCommit": "11ee8cc28023f3309ee62e82d28ed7e282f33b88",
+  "totalBytes": 86167861,
   "documents": [
     {
       "workId": "confessions",
@@ -1122,8 +1122,8 @@
       "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
       "source": "https://archive.org/details/sevenecumenicalc00perc",
       "checked": "2026-12-11",
-      "bytes": 571120,
-      "sha256": "57a7d350135531498fb4cdc209f9aca17a42cee1b935c7ed08953fd27bf7ba37",
+      "bytes": 571815,
+      "sha256": "441192634c1b99d2071bca4c3d60e83c0e2b115d780fd80ed4e2ea2f38896ff1",
       "file": "texts/ia-sevenecumenicalc00perc.txt",
       "provenance": "provenance/ia-sevenecumenicalc00perc.json",
       "read": "https://bibliothecacatholica.com/#/read/seven-ecumenical-councils/ia-sevenecumenicalc00perc",
