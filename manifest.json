@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "origin": "https://texts.bibliothecacatholica.com",
-  "sourceCommit": "b4fba700d4a1270aa9bb03c4f417e114f8114212",
-  "totalBytes": 78478696,
+  "sourceCommit": "9154255b8af3aebbec33eacefee751bb7846278e",
+  "totalBytes": 86684968,
   "documents": [
     {
       "workId": "confessions",
@@ -1107,6 +1107,29 @@
       "details": "https://bibliothecacatholica.com/work/council-of-trent/"
     },
     {
+      "workId": "seven-ecumenical-councils",
+      "editionId": "ia-sevenecumenicalc00perc",
+      "title": "The Seven Ecumenical Councils",
+      "author": "Henry R. Percival",
+      "language": "English",
+      "edition": "Percival's translations and notes, transcription of the Internet Archive scan (Oxford: James Parker and Company; New York: The Christian Literature Company, 1900)",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "Percival, Henry R."
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/sevenecumenicalc00perc",
+      "checked": "2026-12-11",
+      "bytes": 1088922,
+      "sha256": "6703b066a2bc9ece83bd155b7814aafd677296f7b436808e4a7a48b1ba03b615",
+      "file": "texts/ia-sevenecumenicalc00perc.txt",
+      "provenance": "provenance/ia-sevenecumenicalc00perc.json",
+      "read": "https://bibliothecacatholica.com/#/read/seven-ecumenical-councils/ia-sevenecumenicalc00perc",
+      "details": "https://bibliothecacatholica.com/work/seven-ecumenical-councils/"
+    },
+    {
       "workId": "catholic-encyclopedia-advent",
       "editionId": "ia-cathencyc-1907-advent",
       "title": "Advent (The Catholic Encyclopedia, 1907)",
@@ -1238,13 +1261,13 @@
       "title": "The Life of St. Eulalia of Merida",
       "author": "Alban Butler",
       "language": "English",
-      "edition": "Transcription of the Internet Archive scan (Derby: Printed by Richardson and Son, 1842), vol. XII, pp. 229-237",
+      "edition": "Transcription of the Internet Archive scan (Derby: Thomas Richardson and Son, 1846), vol. XII, pp. 229-237",
       "contributors": [],
       "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
       "source": "https://archive.org/details/livesoffathersma12butl",
       "checked": "2026-11-21",
-      "bytes": 18415,
-      "sha256": "46c201668ad1902a6a4c12839e2f58512a802403ceded3c63b975595673c491e",
+      "bytes": 18408,
+      "sha256": "29b3aced5091a881e2b0c2ce46b8e142ddea39a1112f899712e0cdfd3402ecc7",
       "file": "texts/ia-butler-1842-eulalia.txt",
       "provenance": "provenance/ia-butler-1842-eulalia.json",
       "read": "https://bibliothecacatholica.com/#/read/butler-eulalia-merida/ia-butler-1842-eulalia",
@@ -3092,6 +3115,323 @@
       "provenance": "provenance/ia-selectancientiri00meye.json",
       "read": "https://bibliothecacatholica.com/#/read/meyer-ancient-irish-poetry/ia-selectancientiri00meye",
       "details": "https://bibliothecacatholica.com/work/meyer-ancient-irish-poetry/"
+    },
+    {
+      "workId": "introduction-to-the-devout-life",
+      "editionId": "ia-introductiontodefran",
+      "title": "Introduction to the Devout Life",
+      "author": "Francis de Sales",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (F. Pustet & Co., undated, c. 1900)",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/introductiontodefran",
+      "checked": "2026-12-11",
+      "bytes": 547257,
+      "sha256": "2734737f7575a802626eb992181f4fa2ebc580e28319dcd5daab841d1abcd4f3",
+      "file": "texts/ia-introductiontodefran.txt",
+      "provenance": "provenance/ia-introductiontodefran.json",
+      "read": "https://bibliothecacatholica.com/#/read/introduction-to-the-devout-life/ia-introductiontodefran",
+      "details": "https://bibliothecacatholica.com/work/introduction-to-the-devout-life/"
+    },
+    {
+      "workId": "interior-castle",
+      "editionId": "ia-interiorcastleor00tere",
+      "title": "The Interior Castle; or, The Mansions",
+      "author": "Teresa of Ávila",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (London: Thomas Baker, 1921, third edition)",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "The Benedictines of Stanbrook"
+        },
+        {
+          "role": "reviser and annotator",
+          "name": "Zimmerman, Benedict (Prior), O.C.D."
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/interiorcastleor00tere",
+      "checked": "2026-12-11",
+      "bytes": 467532,
+      "sha256": "3bd58e5914a92ef6f93792b368972148f0d09b296d3afd8507a17c8bb17aed11",
+      "file": "texts/ia-interiorcastleor00tere.txt",
+      "provenance": "provenance/ia-interiorcastleor00tere.json",
+      "read": "https://bibliothecacatholica.com/#/read/interior-castle/ia-interiorcastleor00tere",
+      "details": "https://bibliothecacatholica.com/work/interior-castle/"
+    },
+    {
+      "workId": "dark-night-of-the-soul",
+      "editionId": "ia-darknightofsoul00sain",
+      "title": "The Dark Night of the Soul",
+      "author": "John of the Cross",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (London: Thomas Baker, 1908)",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "Lewis, David"
+        },
+        {
+          "role": "corrections and introductory essay",
+          "name": "Zimmerman, Benedict, O.C.D."
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/darknightofsoul00sain",
+      "checked": "2026-12-11",
+      "bytes": 269998,
+      "sha256": "e064a5b31354d7a26cb08414fcceff15f3a6e6e2062eb55f6e09f8c1576a733a",
+      "file": "texts/ia-darknightofsoul00sain.txt",
+      "provenance": "provenance/ia-darknightofsoul00sain.json",
+      "read": "https://bibliothecacatholica.com/#/read/dark-night-of-the-soul/ia-darknightofsoul00sain",
+      "details": "https://bibliothecacatholica.com/work/dark-night-of-the-soul/"
+    },
+    {
+      "workId": "anselm-proslogium-monologium-cur-deus-homo",
+      "editionId": "ia-stanselmeproslog00anseuoft",
+      "title": "Proslogium, Monologium, In Behalf of the Fool, and Cur Deus Homo",
+      "author": "Anselm of Canterbury",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (Chicago: Open Court Publishing Co., 1903)",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "Deane, Sidney Norton"
+        },
+        {
+          "role": "appendix author",
+          "name": "Gaunilo of Marmoutiers"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/stanselmeproslog00anseuoft",
+      "checked": "2026-12-11",
+      "bytes": 520782,
+      "sha256": "793ab262692c244eeffbda23725feb66671739e0ce94bf16557fd10306c5246e",
+      "file": "texts/ia-stanselmeproslog00anseuoft.txt",
+      "provenance": "provenance/ia-stanselmeproslog00anseuoft.json",
+      "read": "https://bibliothecacatholica.com/#/read/anselm-proslogium-monologium-cur-deus-homo/ia-stanselmeproslog00anseuoft",
+      "details": "https://bibliothecacatholica.com/work/anselm-proslogium-monologium-cur-deus-homo/"
+    },
+    {
+      "workId": "catechism-of-the-council-of-trent",
+      "editionId": "ia-thecatechismofth00donouoft",
+      "title": "The Catechism of the Council of Trent",
+      "author": "Catholic Church",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (Baltimore: Lucas Brothers; catalogued 1829)",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "Donovan, J., professor at the Royal College, Maynooth"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/thecatechismofth00donouoft",
+      "checked": "2026-12-11",
+      "bytes": 1180425,
+      "sha256": "56fd7cafc21b860ca6484515a30d284c4a02e7e753e204f23df8b9be4b76ad08",
+      "file": "texts/ia-thecatechismofth00donouoft.txt",
+      "provenance": "provenance/ia-thecatechismofth00donouoft.json",
+      "read": "https://bibliothecacatholica.com/#/read/catechism-of-the-council-of-trent/ia-thecatechismofth00donouoft",
+      "details": "https://bibliothecacatholica.com/work/catechism-of-the-council-of-trent/"
+    },
+    {
+      "workId": "way-of-perfection",
+      "editionId": "ia-thewayofperfecti00tereuoft",
+      "title": "The Way of Perfection",
+      "author": "Teresa of Ávila",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (London: Thomas Baker, 1919, second edition)",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "The Benedictines of Stanbrook"
+        },
+        {
+          "role": "reviser and annotator",
+          "name": "Zimmerman, Benedict (Prior), O.C.D."
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/thewayofperfecti00tereuoft",
+      "checked": "2026-12-11",
+      "bytes": 468779,
+      "sha256": "7ce7846adeab97d82f4a75b7517214cd3b106b3dee7295c13777589f644cd14b",
+      "file": "texts/ia-thewayofperfecti00tereuoft.txt",
+      "provenance": "provenance/ia-thewayofperfecti00tereuoft.json",
+      "read": "https://bibliothecacatholica.com/#/read/way-of-perfection/ia-thewayofperfecti00tereuoft",
+      "details": "https://bibliothecacatholica.com/work/way-of-perfection/"
+    },
+    {
+      "workId": "ascent-of-mount-carmel",
+      "editionId": "ia-ascentofmountcar00johnuoft",
+      "title": "The Ascent of Mount Carmel",
+      "author": "John of the Cross",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (London: Thomas Baker, 1922, fourth impression)",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "Lewis, David"
+        },
+        {
+          "role": "corrections and prefatory essay",
+          "name": "Zimmerman, Benedict, O.C.D."
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/ascentofmountcar00johnuoft",
+      "checked": "2026-12-11",
+      "bytes": 645831,
+      "sha256": "1a4beb33eabe4a75979e1ef405ec30f5ebe8260461d3eef88750c6146ea72d5c",
+      "file": "texts/ia-ascentofmountcar00johnuoft.txt",
+      "provenance": "provenance/ia-ascentofmountcar00johnuoft.json",
+      "read": "https://bibliothecacatholica.com/#/read/ascent-of-mount-carmel/ia-ascentofmountcar00johnuoft",
+      "details": "https://bibliothecacatholica.com/work/ascent-of-mount-carmel/"
+    },
+    {
+      "workId": "true-devotion-to-the-blessed-virgin",
+      "editionId": "ia-bub_gb_OccCAAAAQAAJ",
+      "title": "A Treatise on the True Devotion to the Blessed Virgin",
+      "author": "Louis-Marie Grignion de Montfort",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan, a Google Books copy (London: Burns and Lambert, 1863)",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "Faber, Frederick William"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/bub_gb_OccCAAAAQAAJ",
+      "checked": "2026-12-11",
+      "bytes": 268906,
+      "sha256": "1e7193dedbfd6f41c03f8fee9d9cba287f5dcbe3b483343825c3484ca2325e94",
+      "file": "texts/ia-bub_gb_OccCAAAAQAAJ.txt",
+      "provenance": "provenance/ia-bub_gb_OccCAAAAQAAJ.json",
+      "read": "https://bibliothecacatholica.com/#/read/true-devotion-to-the-blessed-virgin/ia-bub_gb_OccCAAAAQAAJ",
+      "details": "https://bibliothecacatholica.com/work/true-devotion-to-the-blessed-virgin/"
+    },
+    {
+      "workId": "on-the-priesthood",
+      "editionId": "ia-OnThePriesthood",
+      "title": "On the Priesthood",
+      "author": "John Chrysostom",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan, a Google Books copy (London and Edinburgh: Williams and Norgate, 1866)",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "Cowper, B. Harris (Benjamin Harris)"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/OnThePriesthood",
+      "checked": "2026-12-11",
+      "bytes": 254182,
+      "sha256": "c0dd54fe09a9d99b3793331ccd82820045c0c4e5ce494440634e450b454aa86a",
+      "file": "texts/ia-OnThePriesthood.txt",
+      "provenance": "provenance/ia-OnThePriesthood.json",
+      "read": "https://bibliothecacatholica.com/#/read/on-the-priesthood/ia-OnThePriesthood",
+      "details": "https://bibliothecacatholica.com/work/on-the-priesthood/"
+    },
+    {
+      "workId": "bernard-on-the-love-of-god",
+      "editionId": "ia-saintbernardlove00bernuoft",
+      "title": "On the Love of God",
+      "author": "Bernard of Clairvaux",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (London: Burns and Oates, 1884, second edition)",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "Patmore, Marianne Caroline"
+        },
+        {
+          "role": "translator",
+          "name": "Patmore, Coventry"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/saintbernardlove00bernuoft",
+      "checked": "2026-12-11",
+      "bytes": 253582,
+      "sha256": "45137b60dfbb5c1a34151871339d8af8bbe4579fdc3b6fdd42b1796cecf9603b",
+      "file": "texts/ia-saintbernardlove00bernuoft.txt",
+      "provenance": "provenance/ia-saintbernardlove00bernuoft.json",
+      "read": "https://bibliothecacatholica.com/#/read/bernard-on-the-love-of-god/ia-saintbernardlove00bernuoft",
+      "details": "https://bibliothecacatholica.com/work/bernard-on-the-love-of-god/"
+    },
+    {
+      "workId": "dialogues-of-saint-gregory",
+      "editionId": "ia-dialoguesofsaint00greg",
+      "title": "The Dialogues of Saint Gregory",
+      "author": "Gregory the Great",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (London: Philip Lee Warner, 1911)",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "P. W. (early seventeenth-century English version)"
+        },
+        {
+          "role": "editor",
+          "name": "Gardner, Edmund G."
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/dialoguesofsaint00greg",
+      "checked": "2026-12-11",
+      "bytes": 555000,
+      "sha256": "4e0e1f12b9d829ed6820f74ad0ff9e1fd0175a9f9c4ec617c00049d96ebd1c7b",
+      "file": "texts/ia-dialoguesofsaint00greg.txt",
+      "provenance": "provenance/ia-dialoguesofsaint00greg.json",
+      "read": "https://bibliothecacatholica.com/#/read/dialogues-of-saint-gregory/ia-dialoguesofsaint00greg",
+      "details": "https://bibliothecacatholica.com/work/dialogues-of-saint-gregory/"
+    },
+    {
+      "workId": "irenaeus-against-heresies",
+      "editionId": "ia-fivebooksofsiren42iren",
+      "title": "Against Heresies",
+      "author": "Irenaeus of Lyons",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (Oxford and London: James Parker and Co., 1872)",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "Keble, John"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/fivebooksofsiren42iren",
+      "checked": "2026-12-11",
+      "bytes": 1211247,
+      "sha256": "dd556949678eea409f8f9ace05f9ca3fa96d6d02dd76ee6aa1dcc8ecde202534",
+      "file": "texts/ia-fivebooksofsiren42iren.txt",
+      "provenance": "provenance/ia-fivebooksofsiren42iren.json",
+      "read": "https://bibliothecacatholica.com/#/read/irenaeus-against-heresies/ia-fivebooksofsiren42iren",
+      "details": "https://bibliothecacatholica.com/work/irenaeus-against-heresies/"
+    },
+    {
+      "workId": "ayscough-faustula",
+      "editionId": "ia-cu31924013588847",
+      "title": "Faustula",
+      "author": "John Ayscough",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (New York: Benziger Brothers, 1912)",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/cu31924013588847",
+      "checked": "2026-12-11",
+      "bytes": 473836,
+      "sha256": "f09c5c9f042724d53b13bb33ca281bc3b4307b810e661b2ac698a46216e03297",
+      "file": "texts/ia-cu31924013588847.txt",
+      "provenance": "provenance/ia-cu31924013588847.json",
+      "read": "https://bibliothecacatholica.com/#/read/ayscough-faustula/ia-cu31924013588847",
+      "details": "https://bibliothecacatholica.com/work/ayscough-faustula/"
     }
   ]
 }
