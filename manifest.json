@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "origin": "https://texts.bibliothecacatholica.com",
-  "sourceCommit": "1bd0f0bb97df8da3a723d32757dd5c51afb50e66",
-  "totalBytes": 159876807,
+  "sourceCommit": "478b0a46654f004d84a4c46bed6f65f27187c7d3",
+  "totalBytes": 162143354,
   "documents": [
     {
       "workId": "confessions",
@@ -148,11 +148,34 @@
     },
     {
       "workId": "life-of-teresa",
+      "editionId": "pg-8120-r2",
+      "title": "The Life of Saint Teresa of Jesus",
+      "author": "Teresa of Ávila",
+      "language": "English",
+      "edition": "Bibliotheca Catholica edition (London: Thomas Baker; New York: Benziger Bros., 1904)",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "Lewis, David, 1814-1895"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+      "source": "https://bibliothecacatholica.com/credits/#ed-pg-8120-r2",
+      "checked": "2026-12-22",
+      "bytes": 1075676,
+      "sha256": "a3b8b9730eca7b34fcc5cc1505dacf317398c99261a96fe26315327118132495",
+      "file": "texts/pg-8120-r2.txt",
+      "provenance": "provenance/pg-8120-r2.json",
+      "read": "https://bibliothecacatholica.com/#/read/life-of-teresa/pg-8120-r2",
+      "details": "https://bibliothecacatholica.com/work/life-of-teresa/"
+    },
+    {
+      "workId": "life-of-teresa",
       "editionId": "pg-8120",
       "title": "The Life of Saint Teresa of Jesus",
       "author": "Teresa of Ávila",
       "language": "English",
-      "edition": "Project Gutenberg #8120",
+      "edition": "Project Gutenberg #8120 (retired; replaced by our own edition)",
       "contributors": [
         {
           "role": "translator",
@@ -1845,11 +1868,29 @@
     },
     {
       "workId": "glories-of-mary",
+      "editionId": "pg-72411-r2",
+      "title": "The Glories of Mary",
+      "author": "Alphonsus Liguori",
+      "language": "English",
+      "edition": "Bibliotheca Catholica edition (New York: Edward Dunigan and Brother, 1852)",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+      "source": "https://bibliothecacatholica.com/credits/#ed-pg-72411-r2",
+      "checked": "2026-12-22",
+      "bytes": 1190871,
+      "sha256": "563bd9692fe60b835a4fd328e5c928ce6f8b71e055165a060261984b4a05c719",
+      "file": "texts/pg-72411-r2.txt",
+      "provenance": "provenance/pg-72411-r2.json",
+      "read": "https://bibliothecacatholica.com/#/read/glories-of-mary/pg-72411-r2",
+      "details": "https://bibliothecacatholica.com/work/glories-of-mary/"
+    },
+    {
+      "workId": "glories-of-mary",
       "editionId": "pg-72411",
       "title": "The Glories of Mary",
       "author": "Alphonsus Liguori",
       "language": "English",
-      "edition": "Project Gutenberg #72411",
+      "edition": "Project Gutenberg #72411 (retired; replaced by our own edition)",
       "contributors": [],
       "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Project Gutenberg notices retained.",
       "source": "https://www.gutenberg.org/ebooks/72411",
