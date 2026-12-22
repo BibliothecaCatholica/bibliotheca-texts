@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "origin": "https://texts.bibliothecacatholica.com",
-  "sourceCommit": "81ae4dcf9a2795685a53ba3cc3389fa6f5fd06f3",
-  "totalBytes": 163954671,
+  "sourceCommit": "76a78b260bf01a6f2422bddcec72d8f888b0549c",
+  "totalBytes": 168023404,
   "documents": [
     {
       "workId": "confessions",
@@ -8226,6 +8226,102 @@
       "provenance": "provenance/ia-regoledellavitam00cheruoft-ne-en.json",
       "read": "https://bibliothecacatholica.com/#/read/regole-della-vita-matrimoniale/ia-regoledellavitam00cheruoft-ne-en",
       "details": "https://bibliothecacatholica.com/work/regole-della-vita-matrimoniale/"
+    },
+    {
+      "workId": "lapide-matthew-chapters-10-21",
+      "editionId": "ia-thegreatcomment02lapiuoft",
+      "title": "The Great Commentary of Cornelius a Lapide: S. Matthew's Gospel, Chapters X to XXI",
+      "author": "Cornelius a Lapide",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (London: John Hodges, 1889)",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "Thomas W. Mossman"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/thegreatcomment02lapiuoft",
+      "checked": "2026-12-22",
+      "bytes": 970025,
+      "sha256": "e057b334bb987e83242cc07ba17eab3e8b09a44b819bbf90ea7407a724264130",
+      "file": "texts/ia-thegreatcomment02lapiuoft.txt",
+      "provenance": "provenance/ia-thegreatcomment02lapiuoft.json",
+      "read": "https://bibliothecacatholica.com/#/read/lapide-matthew-chapters-10-21/ia-thegreatcomment02lapiuoft",
+      "details": "https://bibliothecacatholica.com/work/lapide-matthew-chapters-10-21/"
+    },
+    {
+      "workId": "lapide-luke",
+      "editionId": "ia-thegreatcommenta04lapiuoft",
+      "title": "The Great Commentary of Cornelius a Lapide: S. Luke's Gospel",
+      "author": "Cornelius a Lapide",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (London: John Hodges, 1892)",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "Thomas W. Mossman"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/thegreatcommenta04lapiuoft",
+      "checked": "2026-12-22",
+      "bytes": 1173525,
+      "sha256": "a065362eccdc3a510d78fa25c7e8245300276e49b917341ed78305cb0f1405ba",
+      "file": "texts/ia-thegreatcommenta04lapiuoft.txt",
+      "provenance": "provenance/ia-thegreatcommenta04lapiuoft.json",
+      "read": "https://bibliothecacatholica.com/#/read/lapide-luke/ia-thegreatcommenta04lapiuoft",
+      "details": "https://bibliothecacatholica.com/work/lapide-luke/"
+    },
+    {
+      "workId": "lapide-john-chapters-1-11",
+      "editionId": "ia-thegreatcommenta05lapiuoft",
+      "title": "The Great Commentary of Cornelius a Lapide: S. John's Gospel, Chapters I to XI",
+      "author": "Cornelius a Lapide",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (London: John Hodges, 1887)",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "Thomas W. Mossman"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/thegreatcommenta05lapiuoft",
+      "checked": "2026-12-22",
+      "bytes": 908260,
+      "sha256": "96301f83e6971c2d01a7fb01eafecf3747ade9a30e9bdac82fb3b2debe60977f",
+      "file": "texts/ia-thegreatcommenta05lapiuoft.txt",
+      "provenance": "provenance/ia-thegreatcommenta05lapiuoft.json",
+      "read": "https://bibliothecacatholica.com/#/read/lapide-john-chapters-1-11/ia-thegreatcommenta05lapiuoft",
+      "details": "https://bibliothecacatholica.com/work/lapide-john-chapters-1-11/"
+    },
+    {
+      "workId": "on-the-trinity-augustine",
+      "editionId": "ia-worksofaureliusa07augu",
+      "title": "On the Trinity",
+      "author": "Augustine of Hippo",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (Edinburgh: T. & T. Clark, 1873)",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "Arthur West Haddan"
+        },
+        {
+          "role": "editor",
+          "name": "Marcus Dods"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/worksofaureliusa07augu",
+      "checked": "2026-12-22",
+      "bytes": 1016923,
+      "sha256": "8d8c1fbdb8044a7fb4bcf49a414c21755a809bc0185aaa47867aa19cb7543581",
+      "file": "texts/ia-worksofaureliusa07augu.txt",
+      "provenance": "provenance/ia-worksofaureliusa07augu.json",
+      "read": "https://bibliothecacatholica.com/#/read/on-the-trinity-augustine/ia-worksofaureliusa07augu",
+      "details": "https://bibliothecacatholica.com/work/on-the-trinity-augustine/"
     }
   ]
 }
