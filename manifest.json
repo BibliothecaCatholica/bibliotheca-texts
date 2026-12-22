@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "origin": "https://texts.bibliothecacatholica.com",
-  "sourceCommit": "ec4f44c4627414df9270d80992318710e60bb009",
-  "totalBytes": 155546083,
+  "sourceCommit": "1bd0f0bb97df8da3a723d32757dd5c51afb50e66",
+  "totalBytes": 159876807,
   "documents": [
     {
       "workId": "confessions",
@@ -1093,11 +1093,29 @@
     },
     {
       "workId": "servile-state",
+      "editionId": "pg-64882-r2",
+      "title": "The Servile State",
+      "author": "Hilaire Belloc",
+      "language": "English",
+      "edition": "Bibliotheca Catholica edition (London and Edinburgh: T. N. Foulis, 1912)",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+      "source": "https://bibliothecacatholica.com/credits/#ed-pg-64882-r2",
+      "checked": "2026-12-22",
+      "bytes": 226366,
+      "sha256": "32afa18ce6e753b54630c5c2c93b6ae8dfba009dbc607f8be745d031356c3e60",
+      "file": "texts/pg-64882-r2.txt",
+      "provenance": "provenance/pg-64882-r2.json",
+      "read": "https://bibliothecacatholica.com/#/read/servile-state/pg-64882-r2",
+      "details": "https://bibliothecacatholica.com/work/servile-state/"
+    },
+    {
+      "workId": "servile-state",
       "editionId": "pg-64882",
       "title": "The Servile State",
       "author": "Hilaire Belloc",
       "language": "English",
-      "edition": "Project Gutenberg #64882",
+      "edition": "Project Gutenberg #64882 (retired; replaced by our own edition)",
       "contributors": [],
       "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Project Gutenberg notices retained.",
       "source": "https://www.gutenberg.org/ebooks/64882",
@@ -4586,11 +4604,34 @@
     },
     {
       "workId": "fabiola",
+      "editionId": "pg-62254-r2",
+      "title": "Fabiola; or, The Church of the Catacombs",
+      "author": "Nicholas Wiseman",
+      "language": "English",
+      "edition": "Bibliotheca Catholica edition (New York: Benziger Brothers, 1886)",
+      "contributors": [
+        {
+          "role": "author of introduction",
+          "name": "Brennan, Richard, 1833?-1893"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+      "source": "https://bibliothecacatholica.com/credits/#ed-pg-62254-r2",
+      "checked": "2026-12-22",
+      "bytes": 832182,
+      "sha256": "5f3bfa52428b717e3cc4dc226fb67b1d66006cad4e94140b25b7f38ac54f0a19",
+      "file": "texts/pg-62254-r2.txt",
+      "provenance": "provenance/pg-62254-r2.json",
+      "read": "https://bibliothecacatholica.com/#/read/fabiola/pg-62254-r2",
+      "details": "https://bibliothecacatholica.com/work/fabiola/"
+    },
+    {
+      "workId": "fabiola",
       "editionId": "pg-62254",
       "title": "Fabiola; or, The Church of the Catacombs",
       "author": "Nicholas Wiseman",
       "language": "English",
-      "edition": "Project Gutenberg #62254",
+      "edition": "Project Gutenberg #62254 (retired; replaced by our own edition)",
       "contributors": [
         {
           "role": "author of introduction",
@@ -7831,6 +7872,224 @@
       "provenance": "provenance/ia-lavieintellectue00sert-ne.json",
       "read": "https://bibliothecacatholica.com/#/read/la-vie-intellectuelle-sertillanges/ia-lavieintellectue00sert-ne",
       "details": "https://bibliothecacatholica.com/work/la-vie-intellectuelle-sertillanges/"
+    },
+    {
+      "workId": "divine-eucharist-eymard",
+      "editionId": "ia-divineeuchariste00eyma",
+      "title": "The Divine Eucharist: The Eucharist and Christian Perfection",
+      "author": "Peter Julian Eymard",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (New York: Fathers of the Blessed Sacrament, 1912)",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/divineeuchariste00eyma",
+      "checked": "2026-12-21",
+      "bytes": 660152,
+      "sha256": "a193adf8db50f33d8390ac6234b107af194a105c43a6cb425028b2da7f8e736d",
+      "file": "texts/ia-divineeuchariste00eyma.txt",
+      "provenance": "provenance/ia-divineeuchariste00eyma.json",
+      "read": "https://bibliothecacatholica.com/#/read/divine-eucharist-eymard/ia-divineeuchariste00eyma",
+      "details": "https://bibliothecacatholica.com/work/divine-eucharist-eymard/"
+    },
+    {
+      "workId": "seven-words-bellarmine",
+      "editionId": "ia-sevenwordsspoken00bell",
+      "title": "The Seven Words Spoken by Christ on the Cross",
+      "author": "Robert Bellarmine",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (London: Burns and Oates, 1877)",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/sevenwordsspoken00bell",
+      "checked": "2026-12-21",
+      "bytes": 328003,
+      "sha256": "40ac7843eef6075864d94039eeb1b65ccfd4580b04c710d6d38e5fdd18b588ed",
+      "file": "texts/ia-sevenwordsspoken00bell.txt",
+      "provenance": "provenance/ia-sevenwordsspoken00bell.json",
+      "read": "https://bibliothecacatholica.com/#/read/seven-words-bellarmine/ia-sevenwordsspoken00bell",
+      "details": "https://bibliothecacatholica.com/work/seven-words-bellarmine/"
+    },
+    {
+      "workId": "meynell-collected-poems-1914",
+      "editionId": "ia-collectedpoemsof00meyniala-nb2",
+      "title": "The Collected Poems of Alice Meynell",
+      "author": "Alice Meynell",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (New York: Charles Scribner's Sons, 1914)",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/collectedpoemsof00meyniala",
+      "checked": "2026-12-21",
+      "bytes": 61210,
+      "sha256": "6c24a528061ed7e1345238fefa112ce120b7d86fb26f1336ceaf8d0758d3245a",
+      "file": "texts/ia-collectedpoemsof00meyniala-nb2.txt",
+      "provenance": "provenance/ia-collectedpoemsof00meyniala-nb2.json",
+      "read": "https://bibliothecacatholica.com/#/read/meynell-collected-poems-1914/ia-collectedpoemsof00meyniala-nb2",
+      "details": "https://bibliothecacatholica.com/work/meynell-collected-poems-1914/"
+    },
+    {
+      "workId": "vonier-divine-motherhood",
+      "editionId": "ia-thedivinemotherh00voniuoft-nb3",
+      "title": "The Divine Motherhood",
+      "author": "Anscar Vonier",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (London and St. Louis: B. Herder, 1921)",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/thedivinemotherh00voniuoft",
+      "checked": "2026-12-21",
+      "bytes": 117978,
+      "sha256": "186f7515c65612b264c463f9e7a457ccc68957af6b5e1d04d598c2290c44783d",
+      "file": "texts/ia-thedivinemotherh00voniuoft-nb3.txt",
+      "provenance": "provenance/ia-thedivinemotherh00voniuoft-nb3.json",
+      "read": "https://bibliothecacatholica.com/#/read/vonier-divine-motherhood/ia-thedivinemotherh00voniuoft-nb3",
+      "details": "https://bibliothecacatholica.com/work/vonier-divine-motherhood/"
+    },
+    {
+      "workId": "balmes-art-of-thinking-well",
+      "editionId": "ia-theartofthinking00balmuoft",
+      "title": "The Art of Thinking Well",
+      "author": "Jaime Balmes",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (Dublin: M. H. Gill and Son, 1882)",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "William McDonald"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/theartofthinking00balmuoft",
+      "checked": "2026-12-21",
+      "bytes": 571210,
+      "sha256": "3cd11416db71577942ccc50f5e6330f47097ded50ea4679e1551eb4c182beee1",
+      "file": "texts/ia-theartofthinking00balmuoft.txt",
+      "provenance": "provenance/ia-theartofthinking00balmuoft.json",
+      "read": "https://bibliothecacatholica.com/#/read/balmes-art-of-thinking-well/ia-theartofthinking00balmuoft",
+      "details": "https://bibliothecacatholica.com/work/balmes-art-of-thinking-well/"
+    },
+    {
+      "workId": "llull-book-of-the-lover-and-the-beloved",
+      "editionId": "ia-bookofloverbelov00lluluoft-nb3",
+      "title": "The Book of the Lover and the Beloved",
+      "author": "Ramon Llull",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (London: Society for Promoting Christian Knowledge, 1923)",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "E. Allison Peers"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/bookofloverbelov00lluluoft",
+      "checked": "2026-12-21",
+      "bytes": 129625,
+      "sha256": "55d50b43fcac0b6f274b9f8d8e8b008f6678ca9b66292abdd17ac44ad38e4722",
+      "file": "texts/ia-bookofloverbelov00lluluoft-nb3.txt",
+      "provenance": "provenance/ia-bookofloverbelov00lluluoft-nb3.json",
+      "read": "https://bibliothecacatholica.com/#/read/llull-book-of-the-lover-and-the-beloved/ia-bookofloverbelov00lluluoft-nb3",
+      "details": "https://bibliothecacatholica.com/work/llull-book-of-the-lover-and-the-beloved/"
+    },
+    {
+      "workId": "chesterton-five-types",
+      "editionId": "ia-30081003676057-c1",
+      "title": "Five Types",
+      "author": "G. K. Chesterton",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (London: Arthur L. Humphreys, 1910)",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/30081003676057",
+      "checked": "2026-12-21",
+      "bytes": 54387,
+      "sha256": "ca17ed97fb35b1e626bec65d970dbec1ef79f86f19206f0a62aca10f6211aaec",
+      "file": "texts/ia-30081003676057-c1.txt",
+      "provenance": "provenance/ia-30081003676057-c1.json",
+      "read": "https://bibliothecacatholica.com/#/read/chesterton-five-types/ia-30081003676057-c1",
+      "details": "https://bibliothecacatholica.com/work/chesterton-five-types/"
+    },
+    {
+      "workId": "hilton-scale-of-perfection",
+      "editionId": "ia-scaleorladderofp00hilt",
+      "title": "The Scale of Perfection",
+      "author": "Walter Hilton",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (London: Westminster Art and Book Company, 1908)",
+      "contributors": [
+        {
+          "role": "other",
+          "name": "J. B. Dalgairns (essay on the spiritual life of mediaeval England)"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/scaleorladderofp00hilt",
+      "checked": "2026-12-21",
+      "bytes": 676095,
+      "sha256": "03a2daa07805899fdbc03a64cf29e2cd0d2a2db1d00b39da443995dfbefc3bd5",
+      "file": "texts/ia-scaleorladderofp00hilt.txt",
+      "provenance": "provenance/ia-scaleorladderofp00hilt.json",
+      "read": "https://bibliothecacatholica.com/#/read/hilton-scale-of-perfection/ia-scaleorladderofp00hilt",
+      "details": "https://bibliothecacatholica.com/work/hilton-scale-of-perfection/"
+    },
+    {
+      "workId": "newman-meditations-and-devotions",
+      "editionId": "ia-theworksofcardinalnewmanmeditations-nb2",
+      "title": "Meditations and Devotions of the Late Cardinal Newman",
+      "author": "John Henry Newman",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (New York: Longmans, Green, and Co., 1916)",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/TheWorksOfCardinalNewmanMeditations",
+      "checked": "2026-12-21",
+      "bytes": 447349,
+      "sha256": "92919bf74e63123112ac0487eb803263cf7ffb591a3eb938050042ee7a66d824",
+      "file": "texts/ia-theworksofcardinalnewmanmeditations-nb2.txt",
+      "provenance": "provenance/ia-theworksofcardinalnewmanmeditations-nb2.json",
+      "read": "https://bibliothecacatholica.com/#/read/newman-meditations-and-devotions/ia-theworksofcardinalnewmanmeditations-nb2",
+      "details": "https://bibliothecacatholica.com/work/newman-meditations-and-devotions/"
+    },
+    {
+      "workId": "regole-della-vita-matrimoniale",
+      "editionId": "ia-regoledellavitam00cheruoft-ne",
+      "title": "Regole della vita matrimoniale",
+      "author": "Cherubino da Siena",
+      "language": "Italian",
+      "edition": "Transcription of the Internet Archive scan (Bologna: Fava e Garagnani, 1888), in Italian",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/regoledellavitam00cheruoft",
+      "checked": "2026-12-22",
+      "bytes": 113681,
+      "sha256": "bea300f6c74bf143421bb1c444896903c9bd3f9b538af76604440b33825b93bb",
+      "file": "texts/ia-regoledellavitam00cheruoft-ne.txt",
+      "provenance": "provenance/ia-regoledellavitam00cheruoft-ne.json",
+      "read": "https://bibliothecacatholica.com/#/read/regole-della-vita-matrimoniale/ia-regoledellavitam00cheruoft-ne",
+      "details": "https://bibliothecacatholica.com/work/regole-della-vita-matrimoniale/"
+    },
+    {
+      "workId": "regole-della-vita-matrimoniale",
+      "editionId": "ia-regoledellavitam00cheruoft-ne-en",
+      "title": "Regole della vita matrimoniale",
+      "author": "Cherubino da Siena",
+      "language": "English",
+      "edition": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Cherubino da Siena, Regole della vita matrimoniale (Bologna, 1888)",
+      "contributors": [
+        {
+          "role": "Translator",
+          "name": "Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5)"
+        }
+      ],
+      "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Italian original is in the public domain in the USA.",
+      "source": "https://bibliothecacatholica.com/credits/#tr-ia-regoledellavitam00cheruoft-ne-en",
+      "checked": "2026-12-22",
+      "bytes": 112486,
+      "sha256": "8a236db55ad368ebc60ab91e55682acb4325ac73772f504bfab65beac174282b",
+      "file": "texts/ia-regoledellavitam00cheruoft-ne-en.txt",
+      "provenance": "provenance/ia-regoledellavitam00cheruoft-ne-en.json",
+      "read": "https://bibliothecacatholica.com/#/read/regole-della-vita-matrimoniale/ia-regoledellavitam00cheruoft-ne-en",
+      "details": "https://bibliothecacatholica.com/work/regole-della-vita-matrimoniale/"
     }
   ]
 }
