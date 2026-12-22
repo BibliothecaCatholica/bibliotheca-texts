@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "origin": "https://texts.bibliothecacatholica.com",
-  "sourceCommit": "a041e072b72d41b9a279b794b18b67f73efc7d85",
-  "totalBytes": 154843058,
+  "sourceCommit": "ec4f44c4627414df9270d80992318710e60bb009",
+  "totalBytes": 155546083,
   "documents": [
     {
       "workId": "confessions",
@@ -7775,11 +7775,52 @@
     },
     {
       "workId": "la-vie-intellectuelle-sertillanges",
-      "editionId": "ia-lavieintellectue00sert-ne",
+      "editionId": "ia-lavieintellectue00sert-ne-r2",
       "title": "La vie intellectuelle",
       "author": "A.-D. Sertillanges",
       "language": "French",
       "edition": "Transcription of the Internet Archive scan (Paris: Éditions de la Revue des Jeunes, 1921), in French",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/lavieintellectue00sert",
+      "checked": "2026-12-22",
+      "bytes": 362831,
+      "sha256": "fddfc7807d95bd0de0809710b7e506fccd6baff98c4577996f2c8c987e70efb7",
+      "file": "texts/ia-lavieintellectue00sert-ne-r2.txt",
+      "provenance": "provenance/ia-lavieintellectue00sert-ne-r2.json",
+      "read": "https://bibliothecacatholica.com/#/read/la-vie-intellectuelle-sertillanges/ia-lavieintellectue00sert-ne-r2",
+      "details": "https://bibliothecacatholica.com/work/la-vie-intellectuelle-sertillanges/"
+    },
+    {
+      "workId": "la-vie-intellectuelle-sertillanges",
+      "editionId": "ia-lavieintellectue00sert-ne-r2-en",
+      "title": "La vie intellectuelle",
+      "author": "A.-D. Sertillanges",
+      "language": "English",
+      "edition": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Sertillanges, La vie intellectuelle (Paris, 1921)",
+      "contributors": [
+        {
+          "role": "Translator",
+          "name": "Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5)"
+        }
+      ],
+      "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the French original is in the public domain in the USA.",
+      "source": "https://bibliothecacatholica.com/credits/#tr-ia-lavieintellectue00sert-ne-r2-en",
+      "checked": "2026-12-22",
+      "bytes": 340194,
+      "sha256": "deaf4b912a3f52a2eea1f7d67adeaccb355b251dd81212c202717fd1113babee",
+      "file": "texts/ia-lavieintellectue00sert-ne-r2-en.txt",
+      "provenance": "provenance/ia-lavieintellectue00sert-ne-r2-en.json",
+      "read": "https://bibliothecacatholica.com/#/read/la-vie-intellectuelle-sertillanges/ia-lavieintellectue00sert-ne-r2-en",
+      "details": "https://bibliothecacatholica.com/work/la-vie-intellectuelle-sertillanges/"
+    },
+    {
+      "workId": "la-vie-intellectuelle-sertillanges",
+      "editionId": "ia-lavieintellectue00sert-ne",
+      "title": "La vie intellectuelle",
+      "author": "A.-D. Sertillanges",
+      "language": "French",
+      "edition": "Transcription of the Internet Archive scan (Paris: Éditions de la Revue des Jeunes, 1921), in French (retired; replaced by the corrected read)",
       "contributors": [],
       "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
       "source": "https://archive.org/details/lavieintellectue00sert",
