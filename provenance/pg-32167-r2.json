@@ -37,5 +37,13 @@
   ],
   "sha256": "811de53b7edff9202416e87aa2914b212df675862c95c975ff28d87fa7a737cf",
   "bytes": 59468,
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (London: Cecil Palmer, 1922). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/ballad-st-barbara/",
+    "citeAs": "G. K. Chesterton, The Ballad of St. Barbara and Other Verses. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/ballad-st-barbara/",
+    "url": "https://bibliothecacatholica.com/work/ballad-st-barbara/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

@@ -552,5 +552,13 @@
       }
     ]
   },
-  "originalScan": "https://archive.org/details/regoledellavitam00cheruoft"
+  "originalScan": "https://archive.org/details/regoledellavitam00cheruoft",
+  "credit": {
+    "kind": "translation",
+    "text": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. Translated by Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5), from Cherubino da Siena, Regole della vita matrimoniale, ristampate per cura di Francesco Zambrini e di Carlo Negroni (Bologna: Fava e Garagnani, 1888). This translation is licensed CC BY 4.0: please credit Bibliotheca Catholica, link to this edition, and say if you changed it. The Italian original is in the public domain in the United States.",
+    "line": "Translation by Bibliotheca Catholica, machine-assisted draft, not human-reviewed · CC BY 4.0 · bibliothecacatholica.com/work/regole-della-vita-matrimoniale/",
+    "citeAs": "Cherubino da Siena, Regole della vita matrimoniale, English translation by Bibliotheca Catholica (machine-assisted), 2026. https://bibliothecacatholica.com/work/regole-della-vita-matrimoniale/",
+    "url": "https://bibliothecacatholica.com/work/regole-della-vita-matrimoniale/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

@@ -210,5 +210,13 @@
   ],
   "text": "data/texts/ia-simplicitytolsto00chesuoft.txt",
   "sha256": "1ff0306fc899b736d17f2651a64e4d14c7a9812bde68e6d54a0563f902481231",
-  "checked": "2026-11-16"
+  "checked": "2026-11-16",
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1912 printing (London : A. L. Humphreys), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/simplicity-and-tolstoy/",
+    "citeAs": "G. K. Chesterton, Simplicity and Tolstoy. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/simplicity-and-tolstoy/",
+    "url": "https://bibliothecacatholica.com/work/simplicity-and-tolstoy/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

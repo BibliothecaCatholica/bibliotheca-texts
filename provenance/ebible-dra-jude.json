@@ -157,5 +157,13 @@
   },
   "sha256": "038f97146f34c6e3e153cb857198d5374dd5e3e26a9ddc164929d1204bba496a",
   "bytes": 4579,
-  "checked": "2026-12-19"
+  "checked": "2026-12-19",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899). Translation by English College at Douay. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/jude-douay-rheims/",
+    "citeAs": "Douay-Rheims Bible, The Catholic Epistle of St. Jude (Douay-Rheims), trans. English College at Douay. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/jude-douay-rheims/",
+    "url": "https://bibliothecacatholica.com/work/jude-douay-rheims/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

@@ -38,5 +38,13 @@
   ],
   "sha256": "24ecb8f851c25437c0b39f53786dde5f34f014a277aa8ab9495d1801896d59c9",
   "bytes": 275311,
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (London; New York; Toronto; Melbourne: Cassell and Company, 1922). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/eugenics-other-evils/",
+    "citeAs": "G. K. Chesterton, Eugenics and Other Evils. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/eugenics-other-evils/",
+    "url": "https://bibliothecacatholica.com/work/eugenics-other-evils/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

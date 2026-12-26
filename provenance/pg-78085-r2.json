@@ -34,5 +34,13 @@
   "removedFromBody": [],
   "sha256": "b1d68a1620d3afd29d84de476fd0e07496fb5edddb3d146ad35b964e1c1bc21d",
   "bytes": 125987,
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (New York: The Macmillan Company, 1926). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/catholic-church-history/",
+    "citeAs": "Hilaire Belloc, The Catholic Church and History. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/catholic-church-history/",
+    "url": "https://bibliothecacatholica.com/work/catholic-church-history/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

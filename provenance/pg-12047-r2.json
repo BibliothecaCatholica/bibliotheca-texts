@@ -34,5 +34,13 @@
   "removedFromBody": [],
   "sha256": "7ce55a889aa50d981549fbd8e996e4be8b7147885e18a97d6a56f26054344d8b",
   "bytes": 720454,
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (Boston and New York: Houghton, Mifflin and Company (The Riverside Press, Cambridge), 1898). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/legends-of-the-madonna/",
+    "citeAs": "Anna Jameson, Legends of the Madonna. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/legends-of-the-madonna/",
+    "url": "https://bibliothecacatholica.com/work/legends-of-the-madonna/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

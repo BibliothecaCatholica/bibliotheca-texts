@@ -6438,5 +6438,13 @@
     "foreignWords": {},
     "measured": "2026-12-21"
   },
-  "note": "The title page of this scan is dated 1845; the archive.org catalogue date differs."
+  "note": "The title page of this scan is dated 1845; the archive.org catalogue date differs.",
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1845 printing (Oxford: John Henry Parker), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/catena-aurea-john-part-2/",
+    "citeAs": "Thomas Aquinas, Catena Aurea: Commentary on the Four Gospels (St. John, Part II). Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/catena-aurea-john-part-2/",
+    "url": "https://bibliothecacatholica.com/work/catena-aurea-john-part-2/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }
