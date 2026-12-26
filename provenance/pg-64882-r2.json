@@ -34,5 +34,13 @@
   "removedFromBody": [],
   "sha256": "32afa18ce6e753b54630c5c2c93b6ae8dfba009dbc607f8be745d031356c3e60",
   "bytes": 226366,
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (London and Edinburgh: T. N. Foulis, 1912). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/servile-state/",
+    "citeAs": "Hilaire Belloc, The Servile State. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/servile-state/",
+    "url": "https://bibliothecacatholica.com/work/servile-state/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

@@ -263,5 +263,13 @@
     "abbreviating",
     "intersperse",
     "chorealis"
-  ]
+  ],
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1925 printing (Cambridge: W. Heffer and Sons), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/superstitions-of-the-sceptic/",
+    "citeAs": "G. K. Chesterton, The Superstitions of the Sceptic. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/superstitions-of-the-sceptic/",
+    "url": "https://bibliothecacatholica.com/work/superstitions-of-the-sceptic/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

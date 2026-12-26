@@ -36,5 +36,13 @@
   ],
   "sha256": "94dd6e37cc92bd286db3b21ff2abc561400a511b4305a93b1180920274f3cbf7",
   "bytes": 762217,
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (London; Edinburgh; Glasgow; New York; Toronto; Melbourne; Bombay: Henry Frowde, Oxford University Press, 1913). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/apologia/",
+    "citeAs": "John Henry Newman, Apologia pro vita sua. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/apologia/",
+    "url": "https://bibliothecacatholica.com/work/apologia/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

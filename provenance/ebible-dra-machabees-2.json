@@ -335,5 +335,13 @@
   },
   "sha256": "81f7fd9cb1f8f27563fec495be898675e1263028bbbe4cce03f93c7cca69de50",
   "bytes": 92208,
-  "checked": "2026-12-19"
+  "checked": "2026-12-19",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899). Translation by English College at Douay. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/second-book-of-machabees-douay-rheims/",
+    "citeAs": "Douay-Rheims Bible, The Second Book of Machabees (Douay-Rheims), trans. English College at Douay. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/second-book-of-machabees-douay-rheims/",
+    "url": "https://bibliothecacatholica.com/work/second-book-of-machabees-douay-rheims/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

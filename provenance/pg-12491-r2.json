@@ -35,5 +35,13 @@
   "removedFromBody": [],
   "sha256": "e5d54bb05c1d053f621efd79ea52059a7cf761dabab9eb87f111a0b81645fb06",
   "bytes": 150339,
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (London: Arthur L. Humphreys, 1902). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/twelve-types/",
+    "citeAs": "G. K. Chesterton, Twelve Types. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/twelve-types/",
+    "url": "https://bibliothecacatholica.com/work/twelve-types/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

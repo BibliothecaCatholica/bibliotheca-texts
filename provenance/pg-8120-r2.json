@@ -41,5 +41,13 @@
   ],
   "sha256": "a3b8b9730eca7b34fcc5cc1505dacf317398c99261a96fe26315327118132495",
   "bytes": 1075676,
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (London: Thomas Baker; New York: Benziger Bros., 1904). Translation by David Lewis. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/life-of-teresa/",
+    "citeAs": "Teresa of Ávila, The Life of Saint Teresa of Jesus, trans. David Lewis. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/life-of-teresa/",
+    "url": "https://bibliothecacatholica.com/work/life-of-teresa/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

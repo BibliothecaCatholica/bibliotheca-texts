@@ -334,5 +334,13 @@
   },
   "sha256": "e2b46068deea9ab8eea8a971e0928082e879508c14d6710727ba21a7d3be19f7",
   "bytes": 52313,
-  "checked": "2026-12-18"
+  "checked": "2026-12-18",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899). Translation by English College at Douay. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/book-of-judith-douay-rheims/",
+    "citeAs": "Douay-Rheims Bible, The Book of Judith (Douay-Rheims), trans. English College at Douay. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/book-of-judith-douay-rheims/",
+    "url": "https://bibliothecacatholica.com/work/book-of-judith-douay-rheims/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

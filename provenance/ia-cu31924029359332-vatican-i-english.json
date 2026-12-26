@@ -1033,5 +1033,13 @@
     "verifiedWords": 0,
     "foreignWords": {},
     "measured": "2026-12-19"
+  },
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1870 printing (London: Longmans, Green, and Co.), then checked and corrected by Bibliotheca Catholica. Translation by Henry Edward Manning. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/dogmatic-constitutions-of-the-first-vatican-council/",
+    "citeAs": "First Vatican Council, The Dogmatic Constitutions of the First Vatican Council, trans. Henry Edward Manning. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/dogmatic-constitutions-of-the-first-vatican-council/",
+    "url": "https://bibliothecacatholica.com/work/dogmatic-constitutions-of-the-first-vatican-council/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
   }
 }

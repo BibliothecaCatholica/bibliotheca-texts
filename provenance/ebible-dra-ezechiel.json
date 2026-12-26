@@ -494,5 +494,13 @@
   },
   "sha256": "1d1b942f845578c90288e86e38921c19623da141c5c969aea7f1c48e25dd09a4",
   "bytes": 211796,
-  "checked": "2026-12-19"
+  "checked": "2026-12-19",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (Sioux City, Iowa: Maurice Fitzgibbon, no year printed; approbations dated 1911, catalogued 1912). Translation by English College at Douay. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/prophecy-of-ezechiel-douay-rheims/",
+    "citeAs": "Douay-Rheims Bible, The Prophecy of Ezechiel (Douay-Rheims), trans. English College at Douay. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/prophecy-of-ezechiel-douay-rheims/",
+    "url": "https://bibliothecacatholica.com/work/prophecy-of-ezechiel-douay-rheims/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

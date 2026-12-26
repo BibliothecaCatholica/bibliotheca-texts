@@ -484,5 +484,13 @@
     "foreignWords": {},
     "measured": "2026-12-21"
   },
-  "note": "wave 3 #15: London: Burns Oates, 1922; confirm title page"
+  "note": "wave 3 #15: London: Burns Oates, 1922; confirm title page",
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1922 printing (London: Burns, Oates and Washbourne), then checked and corrected by Bibliotheca Catholica. Translation by O.P. Aelred Whitacre. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/catechism-of-the-summa/",
+    "citeAs": "Thomas Pègues, Catechism of the Summa Theologica, trans. O.P. Aelred Whitacre. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/catechism-of-the-summa/",
+    "url": "https://bibliothecacatholica.com/work/catechism-of-the-summa/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

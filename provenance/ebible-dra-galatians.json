@@ -245,5 +245,13 @@
   },
   "sha256": "b54634f2d7ae84921daf683b939a7045e132350d931d274e4a0adeee1fdb66a2",
   "bytes": 17596,
-  "checked": "2026-12-19"
+  "checked": "2026-12-19",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (Sioux City, Iowa: Maurice Fitzgibbon, no year printed; approbations dated 1911, catalogued 1912). Translation by English College at Douay. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/galatians-douay-rheims/",
+    "citeAs": "Douay-Rheims Bible, The Epistle of St. Paul to the Galatians (Douay-Rheims), trans. English College at Douay. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/galatians-douay-rheims/",
+    "url": "https://bibliothecacatholica.com/work/galatians-douay-rheims/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }
