@@ -36,5 +36,13 @@
   ],
   "sha256": "cdca57caf2fdac3c5f160f69a63da7131eb03c76d28ae4aaafee546ac20f4e65",
   "bytes": 606305,
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (London: Longmans, Green and Co., 1893). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/loss-and-gain/",
+    "citeAs": "John Henry Newman, Loss and Gain: The Story of a Convert. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/loss-and-gain/",
+    "url": "https://bibliothecacatholica.com/work/loss-and-gain/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

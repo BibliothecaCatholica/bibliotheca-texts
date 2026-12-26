@@ -320,5 +320,13 @@
     "foreignWords": {},
     "measured": "2026-12-21"
   },
-  "note": "The title page of this scan is dated 1882; the archive.org catalogue date differs."
+  "note": "The title page of this scan is dated 1882; the archive.org catalogue date differs.",
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1882 printing (London: Rivingtons), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/parochial-plain-sermons-vii/",
+    "citeAs": "John Henry Newman, Parochial and Plain Sermons, Volume VII. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/parochial-plain-sermons-vii/",
+    "url": "https://bibliothecacatholica.com/work/parochial-plain-sermons-vii/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

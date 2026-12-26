@@ -37,5 +37,13 @@
   ],
   "sha256": "7599b73eed51ca8458e27df83db2b45c2cf532a8c16831fa88f0d4f1be8b56b4",
   "bytes": 301180,
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (London: Methuen & Co., 1920). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/uses-of-diversity/",
+    "citeAs": "G. K. Chesterton, The Uses of Diversity. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/uses-of-diversity/",
+    "url": "https://bibliothecacatholica.com/work/uses-of-diversity/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

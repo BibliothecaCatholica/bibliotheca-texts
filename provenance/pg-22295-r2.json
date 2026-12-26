@@ -36,5 +36,13 @@
   ],
   "sha256": "3f684bcf4bd64ec7228bf370516c2e958d09add871de3f84fa2940e4cc9c33d9",
   "bytes": 422287,
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (London: R. & T. Washbourne, 1914). Translation by O.P. Hugh Pope. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/aquinas-prayer-contemplative/",
+    "citeAs": "Thomas Aquinas, On Prayer and the Contemplative Life, trans. O.P. Hugh Pope. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/aquinas-prayer-contemplative/",
+    "url": "https://bibliothecacatholica.com/work/aquinas-prayer-contemplative/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

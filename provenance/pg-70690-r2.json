@@ -34,5 +34,13 @@
   "removedFromBody": [],
   "sha256": "31d126fc73a3b0db297f8886d2a753e44982cc93f5aa05274dff55d9f545472a",
   "bytes": 175771,
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (London: Chapman & Hall, Ltd., 1914). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/trial-of-john-jasper/",
+    "citeAs": "G. K. Chesterton and others, The Trial of John Jasper for the Murder of Edwin Drood. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/trial-of-john-jasper/",
+    "url": "https://bibliothecacatholica.com/work/trial-of-john-jasper/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

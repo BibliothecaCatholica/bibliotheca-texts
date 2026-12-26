@@ -37,5 +37,13 @@
   ],
   "sha256": "bf3e21bc65e4b8d854a8b4aa0bf3797b3ab24211a1932646d4dcd0628d835cef",
   "bytes": 425292,
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (London: J. M. Dent & Sons, 1911). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/dickens-appreciations-criticisms/",
+    "citeAs": "G. K. Chesterton, Appreciations and Criticisms of the Works of Charles Dickens. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/dickens-appreciations-criticisms/",
+    "url": "https://bibliothecacatholica.com/work/dickens-appreciations-criticisms/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

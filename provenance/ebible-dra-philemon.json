@@ -109,5 +109,13 @@
   },
   "sha256": "0ddb6efc883d089906266a31236323231eab9afaee7c30a1c9ed1c0841fe8fb2",
   "bytes": 3373,
-  "checked": "2026-12-19"
+  "checked": "2026-12-19",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (Sioux City, Iowa: Maurice Fitzgibbon, no year printed; approbations dated 1911, catalogued 1912). Translation by English College at Douay. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/philemon-douay-rheims/",
+    "citeAs": "Douay-Rheims Bible, The Epistle of St. Paul to Philemon (Douay-Rheims), trans. English College at Douay. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/philemon-douay-rheims/",
+    "url": "https://bibliothecacatholica.com/work/philemon-douay-rheims/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

@@ -1149,5 +1149,13 @@
     "Gilfillan",
     "Stourbridge",
     "Boswellian"
-  ]
+  ],
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1911 printing (London: Herbert and Daniel), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/samuel-johnson-meynell/",
+    "citeAs": "G. K. Chesterton, Samuel Johnson. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/samuel-johnson-meynell/",
+    "url": "https://bibliothecacatholica.com/work/samuel-johnson-meynell/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

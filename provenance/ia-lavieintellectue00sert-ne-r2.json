@@ -3629,5 +3629,13 @@
     "Gigord",
     "asembléos"
   ],
-  "notes": "Five words the home PC listed as verified (Elargissements, Epuisé, Gabalda, Gigord, asembléos) are not in the text; removed from verifiedWords on December 22, 2026 and kept in verifiedWordsNotInText."
+  "notes": "Five words the home PC listed as verified (Elargissements, Epuisé, Gabalda, Gigord, asembléos) are not in the text; removed from verifiedWords on December 22, 2026 and kept in verifiedWordsNotInText.",
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1921 printing (Paris: Éditions de la Revue des Jeunes), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/la-vie-intellectuelle-sertillanges/",
+    "citeAs": "A.-D. Sertillanges, La vie intellectuelle. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/la-vie-intellectuelle-sertillanges/",
+    "url": "https://bibliothecacatholica.com/work/la-vie-intellectuelle-sertillanges/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

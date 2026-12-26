@@ -266,5 +266,13 @@
   },
   "sha256": "8d661ec8df7847b8838f94cf3382e99cfd504468a31e4ec39da55af78b26e487",
   "bytes": 23026,
-  "checked": "2026-12-18"
+  "checked": "2026-12-18",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899). Translation by English College at Douay. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/prophecy-of-amos-douay-rheims/",
+    "citeAs": "Douay-Rheims Bible, The Prophecy of Amos (Douay-Rheims), trans. English College at Douay. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/prophecy-of-amos-douay-rheims/",
+    "url": "https://bibliothecacatholica.com/work/prophecy-of-amos-douay-rheims/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

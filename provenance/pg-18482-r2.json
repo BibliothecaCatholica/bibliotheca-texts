@@ -37,5 +37,13 @@
   ],
   "sha256": "3d50f9d5d4b8daa91c9c676859c784052b7c3ca11ce4f6f2db481545e08d4a1b",
   "bytes": 577539,
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (New York: P. J. Kenedy, 1883). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/ancient-lives-saint-patrick/",
+    "citeAs": "James O'Leary (ed.), The Most Ancient Lives of Saint Patrick. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/ancient-lives-saint-patrick/",
+    "url": "https://bibliothecacatholica.com/work/ancient-lives-saint-patrick/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

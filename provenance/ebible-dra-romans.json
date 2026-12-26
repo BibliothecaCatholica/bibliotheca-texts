@@ -311,5 +311,13 @@
   },
   "sha256": "724473b99ebea99f315c62168a1d0871e8e12be2c74a7a29f0c6018ecb510e35",
   "bytes": 52486,
-  "checked": "2026-12-19"
+  "checked": "2026-12-19",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899). Translation by English College at Douay. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/romans-douay-rheims/",
+    "citeAs": "Douay-Rheims Bible, The Epistle of St. Paul to the Romans (Douay-Rheims), trans. English College at Douay. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/romans-douay-rheims/",
+    "url": "https://bibliothecacatholica.com/work/romans-douay-rheims/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

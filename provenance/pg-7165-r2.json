@@ -34,5 +34,13 @@
   "removedFromBody": [],
   "sha256": "5b311139c6477ef543902eb019d02a3367432c203cb0734a00ef2bf5cc5a8bc3",
   "bytes": 273322,
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (London; Paris; New York; Melbourne: Cassell & Company, Limited, 1889). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/legends-of-saint-patrick/",
+    "citeAs": "Aubrey de Vere, The Legends of Saint Patrick. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/legends-of-saint-patrick/",
+    "url": "https://bibliothecacatholica.com/work/legends-of-saint-patrick/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

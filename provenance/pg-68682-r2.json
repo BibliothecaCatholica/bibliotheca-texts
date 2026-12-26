@@ -35,5 +35,13 @@
   "removedFromBody": [],
   "sha256": "f9e920ab280809c26d7447fe0ebca82224b7db686ffd38c485202735b52b76f1",
   "bytes": 380840,
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (New York: Dodd, Mead & Company, 1909). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/charles-dickens-critical-study/",
+    "citeAs": "G. K. Chesterton, Charles Dickens: A Critical Study. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/charles-dickens-critical-study/",
+    "url": "https://bibliothecacatholica.com/work/charles-dickens-critical-study/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }
