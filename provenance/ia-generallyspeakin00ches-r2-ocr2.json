@@ -1692,5 +1692,13 @@
     },
     "report": "docs/research/cm-rereads-2026-12/headings/ia-generallyspeakin00ches-r2-ocr2.rep.json"
   },
-  "headingPlacementNote": "December 17, 2026: the first chapter heading was moved to just after the START marker so it falls inside the text body; no words changed."
+  "headingPlacementNote": "December 17, 2026: the first chapter heading was moved to just after the START marker so it falls inside the text body; no words changed.",
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1929 printing (New York : Dodd, Mead & Co.), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/generally-speaking/",
+    "citeAs": "G. K. Chesterton, Generally Speaking. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/generally-speaking/",
+    "url": "https://bibliothecacatholica.com/work/generally-speaking/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

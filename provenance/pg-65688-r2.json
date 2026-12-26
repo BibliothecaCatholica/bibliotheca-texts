@@ -34,5 +34,13 @@
   "removedFromBody": [],
   "sha256": "9ac6dd6913b6cb4e998921c4b56df1f654d427abecc21fd9028d1a4687109c6b",
   "bytes": 596975,
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (London: Hodder and Stoughton Limited, 1928). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/everlasting-man/",
+    "citeAs": "G. K. Chesterton, The Everlasting Man. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/everlasting-man/",
+    "url": "https://bibliothecacatholica.com/work/everlasting-man/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

@@ -116,5 +116,13 @@
       }
     ]
   },
-  "originalScan": "https://archive.org/details/PatrologiaLatina"
+  "originalScan": "https://archive.org/details/PatrologiaLatina",
+  "credit": {
+    "kind": "translation",
+    "text": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. Translated by Bibliotheca Catholica (machine-assisted, Claude Fable 5.2), from Migne, Patrologia Latina, volume 24 (Paris, 1845), columns 17-22. This translation is licensed CC BY 4.0: please credit Bibliotheca Catholica, link to this edition, and say if you changed it. The Latin original is in the public domain in the United States.",
+    "line": "Translation by Bibliotheca Catholica, machine-assisted draft, not human-reviewed · CC BY 4.0 · bibliothecacatholica.com/work/jerome-isaiah-prologue/",
+    "citeAs": "Jerome, Commentary on Isaiah, Prologue, English translation by Bibliotheca Catholica (machine-assisted), 2026. https://bibliothecacatholica.com/work/jerome-isaiah-prologue/",
+    "url": "https://bibliothecacatholica.com/work/jerome-isaiah-prologue/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

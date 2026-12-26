@@ -35,5 +35,13 @@
   "removedFromBody": [],
   "sha256": "bbb14b6e6c2e4e91a95fb2adc98b6ed5cfec5a190a050e16cc7a865df50b0a68",
   "bytes": 235233,
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (London: W. Collins Sons & Co., 1920). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/irish-impressions/",
+    "citeAs": "G. K. Chesterton, Irish Impressions. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/irish-impressions/",
+    "url": "https://bibliothecacatholica.com/work/irish-impressions/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

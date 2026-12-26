@@ -34,5 +34,13 @@
   "removedFromBody": [],
   "sha256": "70b1a551350884cb45b317efb24b9df0746f56eb13288b607956e15a9f66abde",
   "bytes": 449381,
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (New York: John Lane Company, 1909). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/ball-and-cross/",
+    "citeAs": "G. K. Chesterton, The Ball and the Cross. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/ball-and-cross/",
+    "url": "https://bibliothecacatholica.com/work/ball-and-cross/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

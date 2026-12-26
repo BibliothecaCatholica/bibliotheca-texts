@@ -34,5 +34,13 @@
   "removedFromBody": [],
   "sha256": "75e81455c88daba760014ac48de37ec644f456105a5910754357d47ba51e1628",
   "bytes": 348855,
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (New York: P. F. Collier & Son Company, 1909). Translation by William Benham. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/imitation-of-christ/",
+    "citeAs": "Thomas à Kempis, The Imitation of Christ, trans. William Benham. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/imitation-of-christ/",
+    "url": "https://bibliothecacatholica.com/work/imitation-of-christ/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

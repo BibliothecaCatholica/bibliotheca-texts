@@ -34,5 +34,13 @@
   "removedFromBody": [],
   "sha256": "f54a310c7c0de9cf00bdc970c890e1361638e3d62c4bfd3b5073ff4b253f9588",
   "bytes": 141851,
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (New York: The Macmillan Company, 1927). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/catholic-church-conversion/",
+    "citeAs": "G. K. Chesterton, The Catholic Church and Conversion. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/catholic-church-conversion/",
+    "url": "https://bibliothecacatholica.com/work/catholic-church-conversion/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

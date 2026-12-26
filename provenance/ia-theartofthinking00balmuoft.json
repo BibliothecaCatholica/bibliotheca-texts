@@ -1479,5 +1479,13 @@
     "foreignWords": {},
     "measured": "2026-12-22"
   },
-  "note": "Redeemer Library, Windsor. Title page: Dublin, M. H. Gill & Son, 1882; preceded by a life of Balmes. The scan ends on page 389, partway through the Notes, with a library label covering the page; the text here stops at the end of chapter XXI (page 376) and leaves the incomplete Notes out."
+  "note": "Redeemer Library, Windsor. Title page: Dublin, M. H. Gill & Son, 1882; preceded by a life of Balmes. The scan ends on page 389, partway through the Notes, with a library label covering the page; the text here stops at the end of chapter XXI (page 376) and leaves the incomplete Notes out.",
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1882 printing (Dublin: M. H. Gill and Son), then checked and corrected by Bibliotheca Catholica. Translation by William McDonald. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/balmes-art-of-thinking-well/",
+    "citeAs": "Jaime Balmes, The Art of Thinking Well, trans. William McDonald. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/balmes-art-of-thinking-well/",
+    "url": "https://bibliothecacatholica.com/work/balmes-art-of-thinking-well/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

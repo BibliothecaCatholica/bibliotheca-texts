@@ -428,5 +428,13 @@
   },
   "sha256": "3b7f6fbe5dba7c90e0a3f809da0d903f07ce16bab737c55ab056273719453a1e",
   "bytes": 134110,
-  "checked": "2026-12-19"
+  "checked": "2026-12-19",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899). Translation by English College at Douay. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/first-book-of-kings-douay-rheims/",
+    "citeAs": "Douay-Rheims Bible, The First Book of Kings (Douay-Rheims), trans. English College at Douay. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/first-book-of-kings-douay-rheims/",
+    "url": "https://bibliothecacatholica.com/work/first-book-of-kings-douay-rheims/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

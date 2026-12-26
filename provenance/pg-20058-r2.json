@@ -37,5 +37,13 @@
   ],
   "sha256": "a4ec7cd9921343d2b8ca57573769c13dcbaaa528ce0861c7b661f89ca058d54f",
   "bytes": 311622,
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (New York; London: John Lane Company; John Lane, The Bodley Head, 1906). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/napoleon-notting-hill/",
+    "citeAs": "G. K. Chesterton, The Napoleon of Notting Hill. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/napoleon-notting-hill/",
+    "url": "https://bibliothecacatholica.com/work/napoleon-notting-hill/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

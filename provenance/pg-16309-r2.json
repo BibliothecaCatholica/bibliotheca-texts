@@ -37,5 +37,13 @@
   ],
   "sha256": "33aaa7823180fe9d21661e18094c1cef67bcc62542db95e1d2112737ef214d82",
   "bytes": 194056,
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (New York; London; Bombay; Calcutta: Longmans, Green and Co., 1913). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/paradoxes-catholicism/",
+    "citeAs": "Robert Hugh Benson, Paradoxes of Catholicism. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/paradoxes-catholicism/",
+    "url": "https://bibliothecacatholica.com/work/paradoxes-catholicism/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

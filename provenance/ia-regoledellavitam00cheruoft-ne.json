@@ -949,5 +949,13 @@
     "hyphenCheck": true,
     "measured": "2026-12-22"
   },
-  "note": "Title page (leaf 4): Regole della vita matrimoniale di Frate Cherubino da Siena, ristampate per cura di Francesco Zambrini e di Carlo Negroni, Bologna, Tipi Fava e Garagnani, MDCCCLXXXVIII (1888), edition of 202 numbered copies. A 15th-century text reprinted in 1888; the editors preface, the text and the index are included."
+  "note": "Title page (leaf 4): Regole della vita matrimoniale di Frate Cherubino da Siena, ristampate per cura di Francesco Zambrini e di Carlo Negroni, Bologna, Tipi Fava e Garagnani, MDCCCLXXXVIII (1888), edition of 202 numbered copies. A 15th-century text reprinted in 1888; the editors preface, the text and the index are included.",
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1888 printing (Bologna: Fava e Garagnani), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/regole-della-vita-matrimoniale/",
+    "citeAs": "Cherubino da Siena, Regole della vita matrimoniale. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/regole-della-vita-matrimoniale/",
+    "url": "https://bibliothecacatholica.com/work/regole-della-vita-matrimoniale/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

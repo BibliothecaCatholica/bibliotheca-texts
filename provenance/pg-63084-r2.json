@@ -36,5 +36,13 @@
   ],
   "sha256": "7e760c87ecb30d00a2ff76a7667d61621204254d7421891927d8c40cb5411d09",
   "bytes": 246745,
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (London; Toronto: Hodder and Stoughton Ltd., 1923; catalogued 1923, People's Library edition). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/chesterton-francis/",
+    "citeAs": "G. K. Chesterton, Saint Francis of Assisi. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/chesterton-francis/",
+    "url": "https://bibliothecacatholica.com/work/chesterton-francis/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

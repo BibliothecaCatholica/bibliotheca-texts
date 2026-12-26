@@ -164,5 +164,13 @@
   },
   "sha256": "3664828b6dee250c377aba03f161469d4c2fb18957a3f6baab40d757b500ef50",
   "bytes": 6866,
-  "checked": "2026-12-18"
+  "checked": "2026-12-18",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899). Translation by English College at Douay. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/prophecy-of-aggeus-douay-rheims/",
+    "citeAs": "Douay-Rheims Bible, The Prophecy of Aggeus (Douay-Rheims), trans. English College at Douay. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/prophecy-of-aggeus-douay-rheims/",
+    "url": "https://bibliothecacatholica.com/work/prophecy-of-aggeus-douay-rheims/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

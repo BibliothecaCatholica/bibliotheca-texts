@@ -3694,5 +3694,13 @@
       ]
     ],
     "why": "The home PC settled these words against the page images (crop and a second engine). Hosted bytes never change, so the corrected text is a new edition. Left as they are: the smudged word on leaf 218 (enti:•) and the lost first half of 'participant' at leaf 169, which the PC did not resolve."
+  },
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1921 printing (Paris: Éditions de la Revue des Jeunes), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/la-vie-intellectuelle-sertillanges/",
+    "citeAs": "A.-D. Sertillanges, La vie intellectuelle. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/la-vie-intellectuelle-sertillanges/",
+    "url": "https://bibliothecacatholica.com/work/la-vie-intellectuelle-sertillanges/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
   }
 }
