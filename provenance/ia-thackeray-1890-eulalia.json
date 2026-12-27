@@ -443,5 +443,13 @@
     "floribus"
   ],
   "layout": "verse",
-  "note": "Thackeray's 10-stanza selection of Prudentius, Peristephanon III (St. Eulalia), from Translations from Prudentius (London: George Bell and Sons, 1890), printed pages 120-125 (IA leaves 202-207), with Latin and English on facing pages. It is not the whole poem: a row of asterisks on pp. 122 and 123 marks the stanzas he left out. The Internet Archive identifier translationsfro00thacgoog is mislabeled in the catalog as Hilario Cuevas, Estudio práctico sobre el cultivo del café (Mexico, 1895). The files are the Harvard University Google Books scan of Thackeray 1890 (Google Books id 0zBRe61LLy0C), confirmed from the printed title page ('Translations from Prudentius ... Francis St. John Thackeray ... London: George Bell and Sons ... 1890') and from the PDF title. The catalog date and publisher are not used. English and Latin are both hosted, in the order of the scan, with verse line and stanza breaks kept as printed."
+  "note": "Thackeray's 10-stanza selection of Prudentius, Peristephanon III (St. Eulalia), from Translations from Prudentius (London: George Bell and Sons, 1890), printed pages 120-125 (IA leaves 202-207), with Latin and English on facing pages. It is not the whole poem: a row of asterisks on pp. 122 and 123 marks the stanzas he left out. The Internet Archive identifier translationsfro00thacgoog is mislabeled in the catalog as Hilario Cuevas, Estudio práctico sobre el cultivo del café (Mexico, 1895). The files are the Harvard University Google Books scan of Thackeray 1890 (Google Books id 0zBRe61LLy0C), confirmed from the printed title page ('Translations from Prudentius ... Francis St. John Thackeray ... London: George Bell and Sons ... 1890') and from the PDF title. The catalog date and publisher are not used. English and Latin are both hosted, in the order of the scan, with verse line and stanza breaks kept as printed.",
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1890 printing (London: George Bell and Sons), then checked and corrected by Bibliotheca Catholica. Translation by F. St. J. Thackeray. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/prudentius-eulalia/",
+    "citeAs": "Prudentius, St. Eulalia (Peristephanon III), trans. F. St. J. Thackeray. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/prudentius-eulalia/",
+    "url": "https://bibliothecacatholica.com/work/prudentius-eulalia/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

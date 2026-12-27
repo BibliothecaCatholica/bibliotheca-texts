@@ -269,5 +269,13 @@
     "foreignWords": {},
     "measured": "2026-12-21"
   },
-  "note": "C1 measure: OCR-2 read of the whole scan; front and back matter ranges set after the title and copyright pages are read."
+  "note": "C1 measure: OCR-2 read of the whole scan; front and back matter ranges set after the title and copyright pages are read.",
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1916 printing (London: Methuen and Co.), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/chesterton-shilling-for-my-thoughts/",
+    "citeAs": "G. K. Chesterton, A Shilling for My Thoughts. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/chesterton-shilling-for-my-thoughts/",
+    "url": "https://bibliothecacatholica.com/work/chesterton-shilling-for-my-thoughts/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

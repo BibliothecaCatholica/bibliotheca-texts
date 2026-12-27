@@ -37,5 +37,13 @@
   ],
   "sha256": "c4e38b0d70840845adc6e74b7950056119bb4cffd7024312f6e645ac4728a4b1",
   "bytes": 746858,
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (New York: Dodd, Mead and Company, 1912). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/come-rack/",
+    "citeAs": "Robert Hugh Benson, Come Rack! Come Rope!. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/come-rack/",
+    "url": "https://bibliothecacatholica.com/work/come-rack/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

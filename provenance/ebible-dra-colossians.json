@@ -234,5 +234,13 @@
   },
   "sha256": "45ca80126132a52061741cdf4a5edacffbb4fe271ad9db85a136141e36a44908",
   "bytes": 12046,
-  "checked": "2026-12-19"
+  "checked": "2026-12-19",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899). Translation by English College at Douay. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/colossians-douay-rheims/",
+    "citeAs": "Douay-Rheims Bible, The Epistle of St. Paul to the Colossians (Douay-Rheims), trans. English College at Douay. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/colossians-douay-rheims/",
+    "url": "https://bibliothecacatholica.com/work/colossians-douay-rheims/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

@@ -312,5 +312,13 @@
     "measured": "2026-12-22"
   },
   "layout": "verse",
-  "note": "Title page: New York, Charles Scribner's Sons, 1914. The verso reads 'First Impression, 1913. Ninth Thousand, 1914,' and the book was printed in England."
+  "note": "Title page: New York, Charles Scribner's Sons, 1914. The verso reads 'First Impression, 1913. Ninth Thousand, 1914,' and the book was printed in England.",
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1914 printing (New York: Charles Scribner's Sons), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/meynell-collected-poems-1914/",
+    "citeAs": "Alice Meynell, The Collected Poems of Alice Meynell. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/meynell-collected-poems-1914/",
+    "url": "https://bibliothecacatholica.com/work/meynell-collected-poems-1914/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

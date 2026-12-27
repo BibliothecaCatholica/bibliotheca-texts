@@ -2638,5 +2638,13 @@
     "verifiedWords": 171,
     "foreignWords": {},
     "measured": "2026-12-19"
+  },
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1937 printing (St. Louis: B. Herder Book Co.), then checked and corrected by Bibliotheca Catholica. Translation by H. J. Schroeder. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/disciplinary-decrees-of-the-general-councils/",
+    "citeAs": "H. J. Schroeder, Disciplinary Decrees of the General Councils, trans. H. J. Schroeder. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/disciplinary-decrees-of-the-general-councils/",
+    "url": "https://bibliothecacatholica.com/work/disciplinary-decrees-of-the-general-councils/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
   }
 }

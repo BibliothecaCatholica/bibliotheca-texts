@@ -34,5 +34,13 @@
   "removedFromBody": [],
   "sha256": "7ed578a924af5d8c7077377a7e1deead987d83504d6f0da9ddc6fbdeb7ad79d7",
   "bytes": 818193,
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (London: John C. Nimmo, 1897). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/baring-gould-lives-february/",
+    "citeAs": "Sabine Baring-Gould, The Lives of the Saints: February. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/baring-gould-lives-february/",
+    "url": "https://bibliothecacatholica.com/work/baring-gould-lives-february/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

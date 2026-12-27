@@ -38,5 +38,13 @@
   ],
   "sha256": "519573edc82a81e0bbd97ce50dc02d7958f6943a1797be144f4746193b6e5ca7",
   "bytes": 23206,
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (London: Methuen & Co., 1915). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/wine-water-song/",
+    "citeAs": "G. K. Chesterton, Wine, Water, and Song. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/wine-water-song/",
+    "url": "https://bibliothecacatholica.com/work/wine-water-song/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

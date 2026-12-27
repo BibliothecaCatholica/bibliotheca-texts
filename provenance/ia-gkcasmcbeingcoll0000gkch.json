@@ -1298,5 +1298,13 @@
       "ocr": "Iam all",
       "reading": "I am all"
     }
-  ]
+  ],
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1929 printing (London: Methuen), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/gkc-as-mc/",
+    "citeAs": "G. K. Chesterton, G.K.C. as M.C.. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/gkc-as-mc/",
+    "url": "https://bibliothecacatholica.com/work/gkc-as-mc/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

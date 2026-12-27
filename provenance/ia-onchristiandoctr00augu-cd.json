@@ -2989,5 +2989,13 @@
     "foreignWords": {},
     "measured": "2026-12-21"
   },
-  "note": "Same scan as the Enchiridion edition (T. & T. Clark, 1873, translated by Professor J. F. Shaw); this edition is the first work of that volume, On Christian Doctrine, leaves 14 to 184."
+  "note": "Same scan as the Enchiridion edition (T. & T. Clark, 1873, translated by Professor J. F. Shaw); this edition is the first work of that volume, On Christian Doctrine, leaves 14 to 184.",
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1873 printing (Edinburgh: T. & T. Clark), then checked and corrected by Bibliotheca Catholica. Translation by J. F. Shaw. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/on-christian-doctrine/",
+    "citeAs": "Augustine of Hippo, On Christian Doctrine, trans. J. F. Shaw. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/on-christian-doctrine/",
+    "url": "https://bibliothecacatholica.com/work/on-christian-doctrine/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

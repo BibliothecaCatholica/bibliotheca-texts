@@ -37,5 +37,13 @@
   ],
   "sha256": "ccfbd9e5ee1890ff1eef3a20d625edd20786beb915a28ba3e602d9606b25bc4d",
   "bytes": 23710,
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (London: The Society of SS. Peter & Paul, 1916). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/divorce-versus-democracy/",
+    "citeAs": "G. K. Chesterton, Divorce versus Democracy. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/divorce-versus-democracy/",
+    "url": "https://bibliothecacatholica.com/work/divorce-versus-democracy/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

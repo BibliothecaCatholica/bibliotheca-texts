@@ -54,5 +54,13 @@
     ]
   },
   "textUrl": "https://www.gutenberg.org/cache/epub/3296/pg3296.txt",
-  "checked": "2026-10-21"
+  "checked": "2026-10-21",
+  "credit": {
+    "kind": "gutenberg",
+    "text": "Prepared by Bibliotheca Catholica from Project Gutenberg eBook #3296 (transcribed by Robert S. Munday) and checked against the 1838 printing (Oxford; London: John Henry Parker; J. G. and F. Rivington). Our work: checking against the printing. Translation by E. B. Pusey. Public domain in the United States. The Project Gutenberg license and notices stay with this text. If you share or host it, or one chapter, please keep these credits with it.",
+    "line": "Prepared by Bibliotheca Catholica from Project Gutenberg #3296 · bibliothecacatholica.com/work/confessions/",
+    "citeAs": "Augustine of Hippo, Confessions, trans. E. B. Pusey. Prepared by Bibliotheca Catholica from Project Gutenberg #3296. https://bibliothecacatholica.com/work/confessions/",
+    "url": "https://bibliothecacatholica.com/work/confessions/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

@@ -34,5 +34,13 @@
   "removedFromBody": [],
   "sha256": "40f9bf29fb1dfdd0053a005403525b7bbc280b5fe314680741afff23eeeb9fdc",
   "bytes": 905432,
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (London: John C. Nimmo, 1897). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/baring-gould-lives-january/",
+    "citeAs": "Sabine Baring-Gould, The Lives of the Saints: January. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/baring-gould-lives-january/",
+    "url": "https://bibliothecacatholica.com/work/baring-gould-lives-january/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

@@ -238,5 +238,13 @@
   },
   "sha256": "4944029170ec28ebc2c92701aff5bee22b418e0ac0dd354c5b6216ed27dba3d3",
   "bytes": 20747,
-  "checked": "2026-12-18"
+  "checked": "2026-12-18",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899). Translation by English College at Douay. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/lamentations-of-jeremias-douay-rheims/",
+    "citeAs": "Douay-Rheims Bible, The Lamentations of Jeremias (Douay-Rheims), trans. English College at Douay. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/lamentations-of-jeremias-douay-rheims/",
+    "url": "https://bibliothecacatholica.com/work/lamentations-of-jeremias-douay-rheims/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

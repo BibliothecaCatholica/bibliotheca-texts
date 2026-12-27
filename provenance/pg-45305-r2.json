@@ -36,5 +36,13 @@
   ],
   "sha256": "5695ce81a5de887e59412f8b0918acbc7349ab9b887ccd8f7ca6e1224f9c80a3",
   "bytes": 1388545,
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (Edinburgh: T. & T. Clark, 1871). Translation by Marcus Dods, George Wilson, and J. J. Smith. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/city-of-god/",
+    "citeAs": "Augustine of Hippo, The City of God, trans. Marcus Dods, George Wilson, and J. J. Smith. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/city-of-god/",
+    "url": "https://bibliothecacatholica.com/work/city-of-god/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

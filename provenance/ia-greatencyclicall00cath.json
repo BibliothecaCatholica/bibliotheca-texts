@@ -3029,5 +3029,13 @@
     "foreignWords": {},
     "measured": "2026-12-21"
   },
-  "note": "The copyright and imprimatur page of this printing is dated 1908; the archive.org catalogue date differs."
+  "note": "The copyright and imprimatur page of this printing is dated 1908; the archive.org catalogue date differs.",
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1908 printing (New York: Benziger Brothers), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/great-encyclical-letters-leo-xiii/",
+    "citeAs": "Leo XIII, The Great Encyclical Letters of Pope Leo XIII. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/great-encyclical-letters-leo-xiii/",
+    "url": "https://bibliothecacatholica.com/work/great-encyclical-letters-leo-xiii/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

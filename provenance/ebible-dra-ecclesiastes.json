@@ -278,5 +278,13 @@
   },
   "sha256": "ae593ed0b1bdffbe2a2756ebcfe1f06220921892f0132a7585f0467c2328558a",
   "bytes": 30313,
-  "checked": "2026-12-18"
+  "checked": "2026-12-18",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899). Translation by English College at Douay. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/ecclesiastes-douay-rheims/",
+    "citeAs": "Douay-Rheims Bible, Ecclesiastes (Douay-Rheims), trans. English College at Douay. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/ecclesiastes-douay-rheims/",
+    "url": "https://bibliothecacatholica.com/work/ecclesiastes-douay-rheims/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

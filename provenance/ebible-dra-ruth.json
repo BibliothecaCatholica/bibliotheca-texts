@@ -243,5 +243,13 @@
   },
   "sha256": "0b864fcd2ba5c7b00bf347f2c40c88cc72fa43da06d6133c028a07435b8b14bb",
   "bytes": 14411,
-  "checked": "2026-12-18"
+  "checked": "2026-12-18",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899). Translation by English College at Douay. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/book-of-ruth-douay-rheims/",
+    "citeAs": "Douay-Rheims Bible, The Book of Ruth (Douay-Rheims), trans. English College at Douay. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/book-of-ruth-douay-rheims/",
+    "url": "https://bibliothecacatholica.com/work/book-of-ruth-douay-rheims/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

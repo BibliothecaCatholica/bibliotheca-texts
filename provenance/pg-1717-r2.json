@@ -36,5 +36,13 @@
   ],
   "sha256": "238fd2f877c9082638172a07acd6157ca785ad7fffeecae2bcb69c3ed24d817b",
   "bytes": 338841,
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (New York: Dodd, Mead and Company, 1910). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/whats-wrong-world/",
+    "citeAs": "G. K. Chesterton, What's Wrong with the World. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/whats-wrong-world/",
+    "url": "https://bibliothecacatholica.com/work/whats-wrong-world/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

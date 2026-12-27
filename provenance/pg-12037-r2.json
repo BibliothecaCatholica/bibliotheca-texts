@@ -35,5 +35,13 @@
   "removedFromBody": [],
   "sha256": "ef2a3e9bcaf4738484939d0b2567e56abcd592eec0b3fa43927abd50dcbe363e",
   "bytes": 67652,
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (London: Grant Richards, 1900). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/wild-knight/",
+    "citeAs": "G. K. Chesterton, The Wild Knight and Other Poems. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/wild-knight/",
+    "url": "https://bibliothecacatholica.com/work/wild-knight/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

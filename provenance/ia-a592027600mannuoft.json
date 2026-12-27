@@ -833,5 +833,13 @@
     "measured": "2026-12-21"
   },
   "note": "title page checked on the scan (leaf 6): Henry S. King & Co., London, 1877, by Henry Edward, Cardinal Archbishop of Westminster; publisher advertisements from leaf 218 are left out; footnotes are left out, cut by page position (found from type size and note marks, checked by eye on sample pages)",
-  "printing": "Henry S. King & Co., London, 1877"
+  "printing": "Henry S. King & Co., London, 1877",
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1877 printing (London: Henry S. King & Co.), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/true-story-of-the-vatican-council/",
+    "citeAs": "Henry Edward Manning, The True Story of the Vatican Council. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/true-story-of-the-vatican-council/",
+    "url": "https://bibliothecacatholica.com/work/true-story-of-the-vatican-council/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

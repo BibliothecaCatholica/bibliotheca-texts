@@ -36,5 +36,13 @@
   ],
   "sha256": "b24a9834845edf1c683bac896c6b62874ca46d07961bae8cb10a983d692b2ea2",
   "bytes": 915198,
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (New York: P. J. Kenedy & Sons, 1918). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/life-legends-francis/",
+    "citeAs": "Candide Chalippe, O.F.M., The Life and Legends of Saint Francis of Assisi. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/life-legends-francis/",
+    "url": "https://bibliothecacatholica.com/work/life-legends-francis/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

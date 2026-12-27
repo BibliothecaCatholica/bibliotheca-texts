@@ -36,5 +36,13 @@
   ],
   "sha256": "ecb9feb17622a11de75d54f9ffaf91219bdae4254fbc7d30aa8198958c72612b",
   "bytes": 119160,
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (New York: John Lane Company, 1911). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/ballad-white-horse/",
+    "citeAs": "G. K. Chesterton, The Ballad of the White Horse. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/ballad-white-horse/",
+    "url": "https://bibliothecacatholica.com/work/ballad-white-horse/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

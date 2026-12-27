@@ -887,5 +887,13 @@
       ]
     }
   },
-  "originalScan": "https://archive.org/details/lavieintellectue00sert"
+  "originalScan": "https://archive.org/details/lavieintellectue00sert",
+  "credit": {
+    "kind": "translation",
+    "text": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. Translated by Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5), from A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses méthodes (Paris: Éditions de la Revue des Jeunes, 1921). This translation is licensed CC BY 4.0: please credit Bibliotheca Catholica, link to this edition, and say if you changed it. The French original is in the public domain in the United States.",
+    "line": "Translation by Bibliotheca Catholica, machine-assisted draft, not human-reviewed · CC BY 4.0 · bibliothecacatholica.com/work/la-vie-intellectuelle-sertillanges/",
+    "citeAs": "A.-D. Sertillanges, La vie intellectuelle, English translation by Bibliotheca Catholica (machine-assisted), 2026. https://bibliothecacatholica.com/work/la-vie-intellectuelle-sertillanges/",
+    "url": "https://bibliothecacatholica.com/work/la-vie-intellectuelle-sertillanges/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

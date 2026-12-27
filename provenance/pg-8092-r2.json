@@ -35,5 +35,13 @@
   "removedFromBody": [],
   "sha256": "f5e72e23cd847ee2c268488c178b388777dda45b927bd3afbd8ba1d60d773aa7",
   "bytes": 308306,
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (New York: Dodd, Mead and Company, 1910). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/tremendous-trifles/",
+    "citeAs": "G. K. Chesterton, Tremendous Trifles. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/tremendous-trifles/",
+    "url": "https://bibliothecacatholica.com/work/tremendous-trifles/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

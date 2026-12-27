@@ -1195,5 +1195,13 @@
     "verifiedWords": 0,
     "foreignWords": {},
     "measured": "2026-12-21"
+  },
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1904 printing (London: J. M. Dent), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/life-of-saint-francis-bonaventure/",
+    "citeAs": "Bonaventure, The Life of Saint Francis. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/life-of-saint-francis-bonaventure/",
+    "url": "https://bibliothecacatholica.com/work/life-of-saint-francis-bonaventure/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
   }
 }

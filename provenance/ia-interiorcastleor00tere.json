@@ -4615,5 +4615,13 @@
       ],
       "pages": "301-307"
     }
-  ]
+  ],
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1921 printing (London: Thomas Baker), then checked and corrected by Bibliotheca Catholica. Translation by The Benedictines of Stanbrook. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/interior-castle/",
+    "citeAs": "Teresa of Ávila, The Interior Castle; or, The Mansions, trans. The Benedictines of Stanbrook. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/interior-castle/",
+    "url": "https://bibliothecacatholica.com/work/interior-castle/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

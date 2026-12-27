@@ -2099,5 +2099,13 @@
       "pages": "441-448"
     }
   ],
-  "note": "Title page: The Works of Aurelius Augustine, vol. VII, On the Trinity, translated by Arthur West Haddan, edited by Marcus Dods, T. & T. Clark, Edinburgh, 1873. The text runs to the end of the treatise (page 440); the indexes are left out."
+  "note": "Title page: The Works of Aurelius Augustine, vol. VII, On the Trinity, translated by Arthur West Haddan, edited by Marcus Dods, T. & T. Clark, Edinburgh, 1873. The text runs to the end of the treatise (page 440); the indexes are left out.",
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1873 printing (Edinburgh: T. & T. Clark), then checked and corrected by Bibliotheca Catholica. Translation by Arthur West Haddan. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/on-the-trinity-augustine/",
+    "citeAs": "Augustine of Hippo, On the Trinity, trans. Arthur West Haddan. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/on-the-trinity-augustine/",
+    "url": "https://bibliothecacatholica.com/work/on-the-trinity-augustine/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

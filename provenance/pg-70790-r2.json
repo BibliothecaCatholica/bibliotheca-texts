@@ -34,5 +34,13 @@
   "removedFromBody": [],
   "sha256": "dc8cbbe36ae032be4d32893d7f4f983b646e3fff7a0a67059c95a0d3e441a0f6",
   "bytes": 339850,
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (St. Louis: B. Herder, 1916). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/spiritual-exercises-adapted/",
+    "citeAs": "Ignatius of Loyola, Spiritual Exercises: adapted retreat edition. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/spiritual-exercises-adapted/",
+    "url": "https://bibliothecacatholica.com/work/spiritual-exercises-adapted/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

@@ -35,5 +35,13 @@
   "removedFromBody": [],
   "sha256": "6126bb4ad06237328302f87fc50d4cf76a791f733a5f8582a86d212721783df7",
   "bytes": 331815,
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (London; Edinburgh; Dublin; Leeds; New York: Thomas Nelson and Sons, 1912). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/manalive/",
+    "citeAs": "G. K. Chesterton, Manalive. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/manalive/",
+    "url": "https://bibliothecacatholica.com/work/manalive/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

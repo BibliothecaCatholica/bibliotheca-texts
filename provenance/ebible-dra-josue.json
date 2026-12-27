@@ -713,5 +713,13 @@
   },
   "sha256": "def6d1cf7d46cb9e32476d3b8f668f25f40753aed35d1d13173d1c8255fa20ef",
   "bytes": 97203,
-  "checked": "2026-12-19"
+  "checked": "2026-12-19",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899). Translation by English College at Douay. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/book-of-josue-douay-rheims/",
+    "citeAs": "Douay-Rheims Bible, The Book of Josue (Douay-Rheims), trans. English College at Douay. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/book-of-josue-douay-rheims/",
+    "url": "https://bibliothecacatholica.com/work/book-of-josue-douay-rheims/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

@@ -34,5 +34,13 @@
   "removedFromBody": [],
   "sha256": "417737f1568ebdd4987aefa1d0f8b3a173b8b38e6df5d7d15bd28b1680956668",
   "bytes": 4116106,
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (London: Burns Oates & Washbourne, 1920 to 1929). Translation by Fathers of the English Dominican Province. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/summa-theologiae/",
+    "citeAs": "Thomas Aquinas, Summa Theologiae, trans. Fathers of the English Dominican Province. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/summa-theologiae/",
+    "url": "https://bibliothecacatholica.com/work/summa-theologiae/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

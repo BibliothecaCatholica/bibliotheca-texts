@@ -98,5 +98,13 @@
     "foreignWords": {},
     "measured": "2026-12-22"
   },
-  "note": "1933 printing (Sheed & Ward, London and New York, MCMXXXIII) of the 1926 first edition. Visually checked against title page (leaf 6), imprint (leaf 7), and contents (leaf 8): 25 poems, no added preface, notes, or poems."
+  "note": "1933 printing (Sheed & Ward, London and New York, MCMXXXIII) of the 1926 first edition. Visually checked against title page (leaf 6), imprint (leaf 7), and contents (leaf 8): 25 poems, no added preface, notes, or poems.",
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1926 printing (London and New York: Sheed & Ward, 1933 printing of the), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/queen-of-seven-swords/",
+    "citeAs": "G. K. Chesterton, The Queen of Seven Swords. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/queen-of-seven-swords/",
+    "url": "https://bibliothecacatholica.com/work/queen-of-seven-swords/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

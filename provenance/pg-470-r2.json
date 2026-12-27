@@ -34,5 +34,13 @@
   "removedFromBody": [],
   "sha256": "8e9490e7b5e2fcbced026055a2407eefec51256dcc4be269c751b9b8b5f6fa95",
   "bytes": 365211,
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (London; New York: John Lane, The Bodley Head; John Lane Company, 1919). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/heretics/",
+    "citeAs": "G. K. Chesterton, Heretics. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/heretics/",
+    "url": "https://bibliothecacatholica.com/work/heretics/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

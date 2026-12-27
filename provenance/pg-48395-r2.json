@@ -34,5 +34,13 @@
   "removedFromBody": [],
   "sha256": "3f5e758adea293fb4f685c8843249d6cb6ea0409cce78d245cb2f599f6180d76",
   "bytes": 938773,
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (London: John C. Nimmo, 1897). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/baring-gould-lives-march/",
+    "citeAs": "Sabine Baring-Gould, The Lives of the Saints: March. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/baring-gould-lives-march/",
+    "url": "https://bibliothecacatholica.com/work/baring-gould-lives-march/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

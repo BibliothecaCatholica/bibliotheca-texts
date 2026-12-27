@@ -296,5 +296,13 @@
       "printed1926": "rivals who were running him for standing"
     }
   ],
-  "checked": "2026-11-09"
+  "checked": "2026-11-09",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, edited from the Standard Ebooks edition (CC0), corrected to the 1926 printings. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/incredulity-father-brown/",
+    "citeAs": "G. K. Chesterton, The Incredulity of Father Brown. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/incredulity-father-brown/",
+    "url": "https://bibliothecacatholica.com/work/incredulity-father-brown/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

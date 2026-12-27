@@ -36,5 +36,13 @@
   ],
   "sha256": "cc3569ad3a509ea2c2a8793f542674115435c4d167f3e4f1084628d1576dc0ad",
   "bytes": 376730,
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (New York: Thomas Y. Crowell, 1901). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/virgin-saints-and-martyrs/",
+    "citeAs": "Sabine Baring-Gould, Virgin Saints and Martyrs. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/virgin-saints-and-martyrs/",
+    "url": "https://bibliothecacatholica.com/work/virgin-saints-and-martyrs/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

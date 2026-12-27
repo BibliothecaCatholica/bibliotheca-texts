@@ -35,5 +35,13 @@
   "removedFromBody": [],
   "sha256": "4af896140bc009063d7661c971ca33b14d9528c10af7b83d603f48b2b6452f53",
   "bytes": 184608,
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (New York: Boni and Liveright, 1917). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/utopia-usurers/",
+    "citeAs": "G. K. Chesterton, Utopia of Usurers and Other Essays. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/utopia-usurers/",
+    "url": "https://bibliothecacatholica.com/work/utopia-usurers/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

@@ -35,5 +35,13 @@
   "removedFromBody": [],
   "sha256": "792e7cee771415cb226686efc1f265fc25ce4f1bd22f726bca984533d913d485",
   "bytes": 12105,
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (London: privately printed for Edmund D. Brooks and Alvin Langdon Coburn, 1914). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/london-chesterton/",
+    "citeAs": "G. K. Chesterton, London. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/london-chesterton/",
+    "url": "https://bibliothecacatholica.com/work/london-chesterton/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

@@ -342,5 +342,13 @@
     "Osbourne",
     "Nicoll",
     "Henley"
-  ]
+  ],
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1906 printing (New York: James Pott & Company), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/chesterton-robert-louis-stevenson/",
+    "citeAs": "G. K. Chesterton and W. Robertson Nicoll, Robert Louis Stevenson (Bookman Booklet). Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/chesterton-robert-louis-stevenson/",
+    "url": "https://bibliothecacatholica.com/work/chesterton-robert-louis-stevenson/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

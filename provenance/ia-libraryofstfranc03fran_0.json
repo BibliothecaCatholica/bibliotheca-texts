@@ -2219,5 +2219,13 @@
     "verifiedWords": 1,
     "foreignWords": {},
     "measured": "2026-12-21"
+  },
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1909 printing (London: Burns and Oates), then checked and corrected by Bibliotheca Catholica. Translation by O.S.B. Henry Benedict Mackey. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/catholic-controversy-francis-de-sales/",
+    "citeAs": "Francis de Sales, The Catholic Controversy, trans. O.S.B. Henry Benedict Mackey. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/catholic-controversy-francis-de-sales/",
+    "url": "https://bibliothecacatholica.com/work/catholic-controversy-francis-de-sales/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
   }
 }

@@ -553,5 +553,13 @@
   },
   "sha256": "a46c9013c71c811c89aad3582ab63145c6a10eede0fa61f9ddce3f9027766e43",
   "bytes": 230108,
-  "checked": "2026-12-18"
+  "checked": "2026-12-18",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899). Translation by English College at Douay. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/prophecy-of-jeremias-douay-rheims/",
+    "citeAs": "Douay-Rheims Bible, The Prophecy of Jeremias (Douay-Rheims), trans. English College at Douay. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/prophecy-of-jeremias-douay-rheims/",
+    "url": "https://bibliothecacatholica.com/work/prophecy-of-jeremias-douay-rheims/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

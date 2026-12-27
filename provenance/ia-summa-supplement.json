@@ -106,5 +106,13 @@
   "corrections": 1516,
   "text": "data/texts/ia-summa-supplement.txt",
   "sha256": "0b924be164199ec94207cc66fe0e3712f2a0325d09c71ea4da60dd073e2b0586",
-  "checked": "2026-11-09"
+  "checked": "2026-11-09",
+  "credit": {
+    "kind": "ours",
+    "text": "Bibliotheca Catholica edition. Text read from scans of the English Dominican printings of 1917, 1921, and 1922 (Internet Archive scans), then checked and corrected by Bibliotheca Catholica. Translation by Fathers of the English Dominican Province. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/summa-theologiae/",
+    "citeAs": "Thomas Aquinas, Summa Theologiae, trans. Fathers of the English Dominican Province. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/summa-theologiae/",
+    "url": "https://bibliothecacatholica.com/work/summa-theologiae/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

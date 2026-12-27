@@ -34,5 +34,13 @@
   "removedFromBody": [],
   "sha256": "fd75a04293dbbd4433f0367d130f333d88d67501e4ecdce312a5668a503ea2a1",
   "bytes": 357020,
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (New York; London: John Lane Company; John Lane, The Bodley Head, 1909). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/orthodoxy/",
+    "citeAs": "G. K. Chesterton, Orthodoxy. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/orthodoxy/",
+    "url": "https://bibliothecacatholica.com/work/orthodoxy/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

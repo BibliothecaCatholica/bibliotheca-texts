@@ -34,5 +34,13 @@
   "removedFromBody": [],
   "sha256": "d46e8c74860f625f249e05d8e90c2b69fda177e3b76a3a43b3da3df9ac3cb81c",
   "bytes": 329429,
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (New York: Dodd, Mead and Company, 1910). The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/man-thursday/",
+    "citeAs": "G. K. Chesterton, The Man Who Was Thursday. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/man-thursday/",
+    "url": "https://bibliothecacatholica.com/work/man-thursday/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

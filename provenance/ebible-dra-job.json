@@ -456,5 +456,13 @@
   },
   "sha256": "887ff5547f6a82e7f0a0e2166a88433b2232755f042dd032d6e30b108385359d",
   "bytes": 101457,
-  "checked": "2026-12-18"
+  "checked": "2026-12-18",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899). Translation by English College at Douay. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/book-of-job-douay-rheims/",
+    "citeAs": "Douay-Rheims Bible, The Book of Job (Douay-Rheims), trans. English College at Douay. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/book-of-job-douay-rheims/",
+    "url": "https://bibliothecacatholica.com/work/book-of-job-douay-rheims/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }

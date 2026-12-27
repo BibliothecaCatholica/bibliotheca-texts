@@ -34,5 +34,13 @@
   "removedFromBody": [],
   "sha256": "c75040a3abc94d7be89bcc29b0206fe82b99b0d95325a1bdcb59fedadc1564f1",
   "bytes": 198992,
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "credit": {
+    "kind": "derived",
+    "text": "Bibliotheca Catholica edition, checked against the printing (New York: Benziger Brothers, 1887). Translation by Ella McMahon. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/abandonment/",
+    "citeAs": "Jean-Pierre de Caussade, Abandonment; or, Absolute Surrender to Divine Providence, trans. Ella McMahon. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/abandonment/",
+    "url": "https://bibliothecacatholica.com/work/abandonment/",
+    "request": "The credit is a request, not a license term. Please keep it with any copy."
+  }
 }
