@@ -8,7 +8,7 @@ This repository contains verified copies of the main library’s hosted texts. O
 
 ## Hosting scope
 
-There is **no fixed publication-date cutoff**. Public domain in the United States by date is the usual basis for hosting: in 2026, that means first published in 1930 or earlier, and the line moves forward one year each January 1. Past that line, United States public-domain reasoning stops being automatic, so a later edition is hosted only when its basis is recorded explicitly instead of assumed. Every hosted edition, of any date, needs a named source, a provenance record, and a rights entry before it lands. Texts may come from any source; the rights belong to the edition, not the website it came from.
+There is **no fixed publication-date cutoff**. Public domain in the United States by date is the usual basis for hosting: in 2027, that means first published in 1931 or earlier, and the line moves forward one year each January 1. Past that line, United States public-domain reasoning stops being automatic, so a later edition is hosted only when its basis is recorded explicitly instead of assumed. Every hosted edition, of any date, needs a named source, a provenance record, and a rights entry before it lands. Texts may come from any source; the rights belong to the edition, not the website it came from.
 
 Hosting here is a **United States** designation, not worldwide clearance. No blanket license overrides the individual source notices. An edition with unresolved rights stays out until the question is answered; unknown fails closed.
 
