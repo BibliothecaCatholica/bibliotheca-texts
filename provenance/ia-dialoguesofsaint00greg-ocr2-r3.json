@@ -2117,13 +2117,5 @@
     "count": 34,
     "date": "2026-12-25",
     "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-24/ia-dialoguesofsaint00greg-ocr2-r2.json."
-  },
-  "credit": {
-    "kind": "ours",
-    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1911 printing (London: Philip Lee Warner), then checked and corrected by Bibliotheca Catholica. Translation by P. W.. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
-    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/dialogues-of-saint-gregory/",
-    "citeAs": "Gregory the Great, The Dialogues of Saint Gregory, trans. P. W.. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/dialogues-of-saint-gregory/",
-    "url": "https://bibliothecacatholica.com/work/dialogues-of-saint-gregory/",
-    "request": "The credit is a request, not a license term. Please keep it with any copy."
   }
 }

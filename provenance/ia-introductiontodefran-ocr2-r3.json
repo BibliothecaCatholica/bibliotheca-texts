@@ -1477,13 +1477,5 @@
     "count": 155,
     "date": "2026-12-24",
     "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-24/ia-introductiontodefran-ocr2-r2.json."
-  },
-  "credit": {
-    "kind": "ours",
-    "text": "Bibliotheca Catholica edition. Text read from a scan of the 1900 printing (F. Pustet & Co., undated, c.), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
-    "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/introduction-to-the-devout-life/",
-    "citeAs": "Francis de Sales, Introduction to the Devout Life. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/introduction-to-the-devout-life/",
-    "url": "https://bibliothecacatholica.com/work/introduction-to-the-devout-life/",
-    "request": "The credit is a request, not a license term. Please keep it with any copy."
   }
 }

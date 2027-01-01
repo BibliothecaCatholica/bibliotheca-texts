@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "origin": "https://texts.bibliothecacatholica.com",
-  "sourceCommit": "b7c2ca13cf649608a9cdb691d17152616b279359",
-  "totalBytes": 207174959,
+  "sourceCommit": "a74cd1443e829e433520c616ca1c7e9f7978a768",
+  "totalBytes": 224187282,
   "documents": [
     {
       "workId": "confessions",
@@ -7169,6 +7169,32 @@
       }
     },
     {
+      "workId": "crown-of-sorrow",
+      "editionId": "ia-thecrownofsorrow00gooduoft",
+      "title": "The Crown of Sorrow",
+      "author": "Alban Goodier, S.J.",
+      "language": "English",
+      "edition": "Bibliotheca Catholica edition (London: Burns Oates & Washbourne, fifth impression, 1936)",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/thecrownofsorrow00gooduoft",
+      "checked": "2026-12-30",
+      "bytes": 218207,
+      "sha256": "69d057db07aa94523a7e44ae6e78272e68c54df25cbc72ed18c630783048b7b3",
+      "file": "texts/ia-thecrownofsorrow00gooduoft.txt",
+      "provenance": "provenance/ia-thecrownofsorrow00gooduoft.json",
+      "read": "https://bibliothecacatholica.com/#/read/crown-of-sorrow/ia-thecrownofsorrow00gooduoft",
+      "details": "https://bibliothecacatholica.com/work/crown-of-sorrow/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1936 printing (London: Burns Oates & Washbourne, fifth impression), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/crown-of-sorrow/",
+        "citeAs": "Alban Goodier, S.J., The Crown of Sorrow. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/crown-of-sorrow/",
+        "url": "https://bibliothecacatholica.com/work/crown-of-sorrow/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
       "workId": "short-history-england",
       "editionId": "pg-20897-r2",
       "title": "A Short History of England",
@@ -9427,20 +9453,20 @@
     },
     {
       "workId": "generally-speaking",
-      "editionId": "ia-generallyspeakin00ches-r2-ocr2",
+      "editionId": "ia-generallyspeakin00ches-r2-ocr2-r2",
       "title": "Generally Speaking",
       "author": "G. K. Chesterton",
       "language": "English",
-      "edition": "Transcription of the Internet Archive scan (New York : Dodd, Mead & Co., 1929), corrected (second reading)",
+      "edition": "Transcription of the Internet Archive scan (New York : Dodd, Mead & Co., 1929), corrected (second reading), corrected",
       "contributors": [],
       "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
       "source": "https://archive.org/details/generallyspeakin00ches",
-      "checked": "2026-12-17",
-      "bytes": 377232,
-      "sha256": "c51ca58c3fcb3e30aec8ccfc402ea827d9bf90259d63efdb2dee143818cdbfc5",
-      "file": "texts/ia-generallyspeakin00ches-r2-ocr2.txt",
-      "provenance": "provenance/ia-generallyspeakin00ches-r2-ocr2.json",
-      "read": "https://bibliothecacatholica.com/#/read/generally-speaking/ia-generallyspeakin00ches-r2-ocr2",
+      "checked": "2026-12-30",
+      "bytes": 377304,
+      "sha256": "c8c7f39194b3dc6210a4e046266bef19f4b5a684fa5c13147b9b0930af1185af",
+      "file": "texts/ia-generallyspeakin00ches-r2-ocr2-r2.txt",
+      "provenance": "provenance/ia-generallyspeakin00ches-r2-ocr2-r2.json",
+      "read": "https://bibliothecacatholica.com/#/read/generally-speaking/ia-generallyspeakin00ches-r2-ocr2-r2",
       "details": "https://bibliothecacatholica.com/work/generally-speaking/",
       "credit": {
         "kind": "ours",
@@ -9450,6 +9476,24 @@
         "url": "https://bibliothecacatholica.com/work/generally-speaking/",
         "request": "The credit is a request, not a license term. Please keep it with any copy."
       }
+    },
+    {
+      "workId": "generally-speaking",
+      "editionId": "ia-generallyspeakin00ches-r2-ocr2",
+      "title": "Generally Speaking",
+      "author": "G. K. Chesterton",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (New York : Dodd, Mead & Co., 1929), corrected (second reading) (retired; replaced by the corrected edition)",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/generallyspeakin00ches",
+      "checked": "2026-12-17",
+      "bytes": 377232,
+      "sha256": "c51ca58c3fcb3e30aec8ccfc402ea827d9bf90259d63efdb2dee143818cdbfc5",
+      "file": "texts/ia-generallyspeakin00ches-r2-ocr2.txt",
+      "provenance": "provenance/ia-generallyspeakin00ches-r2-ocr2.json",
+      "read": "https://bibliothecacatholica.com/#/read/generally-speaking/ia-generallyspeakin00ches-r2-ocr2",
+      "details": "https://bibliothecacatholica.com/work/generally-speaking/"
     },
     {
       "workId": "generally-speaking",
@@ -9997,20 +10041,20 @@
     },
     {
       "workId": "introduction-to-the-devout-life",
-      "editionId": "ia-introductiontodefran-ocr2-r3",
+      "editionId": "ia-introductiontodefran-ocr2-r4",
       "title": "Introduction to the Devout Life",
       "author": "Francis de Sales",
       "language": "English",
-      "edition": "Transcription of the Internet Archive scan (F. Pustet & Co., undated, c. 1900) (second reading), corrected, corrected",
+      "edition": "Transcription of the Internet Archive scan (F. Pustet & Co., undated, c. 1900) (second reading), corrected, corrected, corrected",
       "contributors": [],
       "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
       "source": "https://archive.org/details/introductiontodefran",
-      "checked": "2026-12-24",
-      "bytes": 550269,
-      "sha256": "56860b107871dcecb47956118b9644171ae42b388541a03ed397431d34f86013",
-      "file": "texts/ia-introductiontodefran-ocr2-r3.txt",
-      "provenance": "provenance/ia-introductiontodefran-ocr2-r3.json",
-      "read": "https://bibliothecacatholica.com/#/read/introduction-to-the-devout-life/ia-introductiontodefran-ocr2-r3",
+      "checked": "2026-12-28",
+      "bytes": 550673,
+      "sha256": "afc9fe7f5d94fca43f69e1796e633b98ce974e5209c21be62179cb75c8ca48a8",
+      "file": "texts/ia-introductiontodefran-ocr2-r4.txt",
+      "provenance": "provenance/ia-introductiontodefran-ocr2-r4.json",
+      "read": "https://bibliothecacatholica.com/#/read/introduction-to-the-devout-life/ia-introductiontodefran-ocr2-r4",
       "details": "https://bibliothecacatholica.com/work/introduction-to-the-devout-life/",
       "credit": {
         "kind": "ours",
@@ -10020,6 +10064,24 @@
         "url": "https://bibliothecacatholica.com/work/introduction-to-the-devout-life/",
         "request": "The credit is a request, not a license term. Please keep it with any copy."
       }
+    },
+    {
+      "workId": "introduction-to-the-devout-life",
+      "editionId": "ia-introductiontodefran-ocr2-r3",
+      "title": "Introduction to the Devout Life",
+      "author": "Francis de Sales",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (F. Pustet & Co., undated, c. 1900) (second reading), corrected, corrected (retired; replaced by the corrected edition)",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/introductiontodefran",
+      "checked": "2026-12-24",
+      "bytes": 550269,
+      "sha256": "56860b107871dcecb47956118b9644171ae42b388541a03ed397431d34f86013",
+      "file": "texts/ia-introductiontodefran-ocr2-r3.txt",
+      "provenance": "provenance/ia-introductiontodefran-ocr2-r3.json",
+      "read": "https://bibliothecacatholica.com/#/read/introduction-to-the-devout-life/ia-introductiontodefran-ocr2-r3",
+      "details": "https://bibliothecacatholica.com/work/introduction-to-the-devout-life/"
     },
     {
       "workId": "introduction-to-the-devout-life",
@@ -10731,11 +10793,46 @@
     },
     {
       "workId": "dialogues-of-saint-gregory",
+      "editionId": "ia-dialoguesofsaint00greg-ocr2-r4",
+      "title": "The Dialogues of Saint Gregory",
+      "author": "Gregory the Great",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (London: Philip Lee Warner, 1911) (second reading), corrected, corrected, corrected",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "P. W. (early seventeenth-century English version)"
+        },
+        {
+          "role": "editor",
+          "name": "Gardner, Edmund G."
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/dialoguesofsaint00greg",
+      "checked": "2026-12-26",
+      "bytes": 555866,
+      "sha256": "05116276fa962792a0f18b20e9199c42c5b942cfcd03369b3f55319907cd51d6",
+      "file": "texts/ia-dialoguesofsaint00greg-ocr2-r4.txt",
+      "provenance": "provenance/ia-dialoguesofsaint00greg-ocr2-r4.json",
+      "read": "https://bibliothecacatholica.com/#/read/dialogues-of-saint-gregory/ia-dialoguesofsaint00greg-ocr2-r4",
+      "details": "https://bibliothecacatholica.com/work/dialogues-of-saint-gregory/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1911 printing (London: Philip Lee Warner), then checked and corrected by Bibliotheca Catholica. Translation by P. W.. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/dialogues-of-saint-gregory/",
+        "citeAs": "Gregory the Great, The Dialogues of Saint Gregory, trans. P. W.. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/dialogues-of-saint-gregory/",
+        "url": "https://bibliothecacatholica.com/work/dialogues-of-saint-gregory/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "dialogues-of-saint-gregory",
       "editionId": "ia-dialoguesofsaint00greg-ocr2-r3",
       "title": "The Dialogues of Saint Gregory",
       "author": "Gregory the Great",
       "language": "English",
-      "edition": "Transcription of the Internet Archive scan (London: Philip Lee Warner, 1911) (second reading), corrected, corrected",
+      "edition": "Transcription of the Internet Archive scan (London: Philip Lee Warner, 1911) (second reading), corrected, corrected (retired; replaced by the corrected edition)",
       "contributors": [
         {
           "role": "translator",
@@ -10754,15 +10851,7 @@
       "file": "texts/ia-dialoguesofsaint00greg-ocr2-r3.txt",
       "provenance": "provenance/ia-dialoguesofsaint00greg-ocr2-r3.json",
       "read": "https://bibliothecacatholica.com/#/read/dialogues-of-saint-gregory/ia-dialoguesofsaint00greg-ocr2-r3",
-      "details": "https://bibliothecacatholica.com/work/dialogues-of-saint-gregory/",
-      "credit": {
-        "kind": "ours",
-        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1911 printing (London: Philip Lee Warner), then checked and corrected by Bibliotheca Catholica. Translation by P. W.. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
-        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/dialogues-of-saint-gregory/",
-        "citeAs": "Gregory the Great, The Dialogues of Saint Gregory, trans. P. W.. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/dialogues-of-saint-gregory/",
-        "url": "https://bibliothecacatholica.com/work/dialogues-of-saint-gregory/",
-        "request": "The credit is a request, not a license term. Please keep it with any copy."
-      }
+      "details": "https://bibliothecacatholica.com/work/dialogues-of-saint-gregory/"
     },
     {
       "workId": "dialogues-of-saint-gregory",
@@ -11570,20 +11659,20 @@
     },
     {
       "workId": "explanation-baltimore-catechism",
-      "editionId": "ia-explanationofbal00kink-r2",
+      "editionId": "ia-explanationofbal00kink-r3",
       "title": "An Explanation of the Baltimore Catechism of Christian Doctrine",
       "author": "Thomas L. Kinkead",
       "language": "English",
-      "edition": "Transcription of the Internet Archive scan (New York: Benziger Brothers, 1921), corrected",
+      "edition": "Transcription of the Internet Archive scan (New York: Benziger Brothers, 1921), corrected, corrected",
       "contributors": [],
       "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
       "source": "https://archive.org/details/explanationofbal00kink",
-      "checked": "2026-12-23",
-      "bytes": 714434,
-      "sha256": "674b1a8953abbffcfa6fdd86ee5af4e8606d9842f1a869abfb07780846e7e794",
-      "file": "texts/ia-explanationofbal00kink-r2.txt",
-      "provenance": "provenance/ia-explanationofbal00kink-r2.json",
-      "read": "https://bibliothecacatholica.com/#/read/explanation-baltimore-catechism/ia-explanationofbal00kink-r2",
+      "checked": "2026-12-30",
+      "bytes": 713758,
+      "sha256": "8e90697dc4a372e62e265fac7044c0af04c79fefd7f9de62290bf120bacb1285",
+      "file": "texts/ia-explanationofbal00kink-r3.txt",
+      "provenance": "provenance/ia-explanationofbal00kink-r3.json",
+      "read": "https://bibliothecacatholica.com/#/read/explanation-baltimore-catechism/ia-explanationofbal00kink-r3",
       "details": "https://bibliothecacatholica.com/work/explanation-baltimore-catechism/",
       "credit": {
         "kind": "ours",
@@ -11593,6 +11682,24 @@
         "url": "https://bibliothecacatholica.com/work/explanation-baltimore-catechism/",
         "request": "The credit is a request, not a license term. Please keep it with any copy."
       }
+    },
+    {
+      "workId": "explanation-baltimore-catechism",
+      "editionId": "ia-explanationofbal00kink-r2",
+      "title": "An Explanation of the Baltimore Catechism of Christian Doctrine",
+      "author": "Thomas L. Kinkead",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (New York: Benziger Brothers, 1921), corrected (retired; replaced by the corrected edition)",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/explanationofbal00kink",
+      "checked": "2026-12-23",
+      "bytes": 714434,
+      "sha256": "674b1a8953abbffcfa6fdd86ee5af4e8606d9842f1a869abfb07780846e7e794",
+      "file": "texts/ia-explanationofbal00kink-r2.txt",
+      "provenance": "provenance/ia-explanationofbal00kink-r2.json",
+      "read": "https://bibliothecacatholica.com/#/read/explanation-baltimore-catechism/ia-explanationofbal00kink-r2",
+      "details": "https://bibliothecacatholica.com/work/explanation-baltimore-catechism/"
     },
     {
       "workId": "explanation-baltimore-catechism",
@@ -11926,8 +12033,8 @@
       "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
       "source": "https://archive.org/details/collectedpoemsof0000ches",
       "checked": "2026-12-21",
-      "bytes": 375493,
-      "sha256": "213addcd9670a5912bdc41bafe2dd73de04c68052c838042e33918f68b8d8f01",
+      "bytes": 375468,
+      "sha256": "3a2a6728caa3cb0c25662dd1b0710064ea0ff334a0436524c0bcedbd009ed335",
       "file": "texts/ia-collectedpoemsof0000ches-c1.txt",
       "provenance": "provenance/ia-collectedpoemsof0000ches-c1.json",
       "read": "https://bibliothecacatholica.com/#/read/chesterton-collected-poems-1927/ia-collectedpoemsof0000ches-c1",
@@ -13390,6 +13497,63 @@
       }
     },
     {
+      "workId": "lettere-giovanni-dalle-celle",
+      "editionId": "ia-bub_gb_Y29JAAAAMAAJ-ne",
+      "title": "Lettere del beato Don Giovanni dalle Celle",
+      "author": "Giovanni dalle Celle",
+      "language": "Italian",
+      "edition": "Transcription of the Internet Archive scan (Rome: Tipografia dei classici sacri, 1845), in Italian",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/bub_gb_Y29JAAAAMAAJ",
+      "checked": "2026-12-30",
+      "bytes": 258629,
+      "sha256": "c8f2720b8399151f980a31002b2a089b8a538168c2edd2f24aec4eb21adf5df3",
+      "file": "texts/ia-bub_gb_Y29JAAAAMAAJ-ne.txt",
+      "provenance": "provenance/ia-bub_gb_Y29JAAAAMAAJ-ne.json",
+      "read": "https://bibliothecacatholica.com/#/read/lettere-giovanni-dalle-celle/ia-bub_gb_Y29JAAAAMAAJ-ne",
+      "details": "https://bibliothecacatholica.com/work/lettere-giovanni-dalle-celle/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1845 printing (Rome: Tipografia dei classici sacri), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/lettere-giovanni-dalle-celle/",
+        "citeAs": "Giovanni dalle Celle, Lettere del beato Don Giovanni dalle Celle. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/lettere-giovanni-dalle-celle/",
+        "url": "https://bibliothecacatholica.com/work/lettere-giovanni-dalle-celle/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "lettere-giovanni-dalle-celle",
+      "editionId": "ia-bub_gb_Y29JAAAAMAAJ-ne-en",
+      "title": "Lettere del beato Don Giovanni dalle Celle",
+      "author": "Giovanni dalle Celle",
+      "language": "English",
+      "edition": "English translation by Bibliotheca Catholica, machine-assisted (2026), from the Lettere of Giovanni dalle Celle (Rome, 1845)",
+      "contributors": [
+        {
+          "role": "Translator",
+          "name": "Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5 and Claude Fable 5.2)"
+        }
+      ],
+      "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Italian original is in the public domain in the USA.",
+      "source": "https://bibliothecacatholica.com/credits/#tr-ia-bub_gb_Y29JAAAAMAAJ-ne-en",
+      "checked": "2026-12-30",
+      "bytes": 272551,
+      "sha256": "7f6fa92266b604e98f720470642e61925eeb09a9e5575c6c07891bb2b21e9ffd",
+      "file": "texts/ia-bub_gb_Y29JAAAAMAAJ-ne-en.txt",
+      "provenance": "provenance/ia-bub_gb_Y29JAAAAMAAJ-ne-en.json",
+      "read": "https://bibliothecacatholica.com/#/read/lettere-giovanni-dalle-celle/ia-bub_gb_Y29JAAAAMAAJ-ne-en",
+      "details": "https://bibliothecacatholica.com/work/lettere-giovanni-dalle-celle/",
+      "credit": {
+        "kind": "translation",
+        "text": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. Translated by Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5 and Claude Fable 5.2), from Lettere del beato Don Giovanni dalle Celle, monaco vallombrosano (Rome: Tipografia dei classici sacri, 1845). This translation is licensed CC BY 4.0: please credit Bibliotheca Catholica, link to this edition, and say if you changed it. The Italian original is in the public domain in the United States.",
+        "line": "Translation by Bibliotheca Catholica, machine-assisted draft, not human-reviewed · CC BY 4.0 · bibliothecacatholica.com/work/lettere-giovanni-dalle-celle/",
+        "citeAs": "Giovanni dalle Celle, Lettere del beato Don Giovanni dalle Celle, English translation by Bibliotheca Catholica (machine-assisted), 2026. https://bibliothecacatholica.com/work/lettere-giovanni-dalle-celle/",
+        "url": "https://bibliothecacatholica.com/work/lettere-giovanni-dalle-celle/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
       "workId": "hannay-wisdom-of-the-desert",
       "editionId": "ia-wisdomofdesert00birmrich",
       "title": "The Wisdom of the Desert",
@@ -13654,8 +13818,8 @@
       "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
       "source": "https://archive.org/details/a615268500wiseuoft",
       "checked": "2026-12-24",
-      "bytes": 244323,
-      "sha256": "7a4f7ff90b04ff67ce8b63871d761d30a6156efb2b5b5fe5160201d8e1ffcb1a",
+      "bytes": 244362,
+      "sha256": "a257c161888f7d39ea727967529adb8eb0878f5257cc451701358cbaaa501b05",
       "file": "texts/ia-a615268500wiseuoft.txt",
       "provenance": "provenance/ia-a615268500wiseuoft.json",
       "read": "https://bibliothecacatholica.com/#/read/wiseman-lectures-holy-week/ia-a615268500wiseuoft",
@@ -13732,6 +13896,1096 @@
         "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/sienkiewicz-knights-of-the-cross/",
         "citeAs": "Henryk Sienkiewicz, The Knights of the Cross. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/sienkiewicz-knights-of-the-cross/",
         "url": "https://bibliothecacatholica.com/work/sienkiewicz-knights-of-the-cross/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "belloc-french-revolution",
+      "editionId": "ia-frenchrevolution00bellrich",
+      "title": "The French Revolution",
+      "author": "Hilaire Belloc",
+      "language": "English",
+      "edition": "Bibliotheca Catholica edition (New York: Henry Holt and Company, 1911)",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/frenchrevolution00bellrich",
+      "checked": "2026-12-27",
+      "bytes": 350594,
+      "sha256": "a8d3d478613469f979cec8541d0fef2cdfdb7c7e058f3bb9a10d86658018a811",
+      "file": "texts/ia-frenchrevolution00bellrich.txt",
+      "provenance": "provenance/ia-frenchrevolution00bellrich.json",
+      "read": "https://bibliothecacatholica.com/#/read/belloc-french-revolution/ia-frenchrevolution00bellrich",
+      "details": "https://bibliothecacatholica.com/work/belloc-french-revolution/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from scans of Hilaire Belloc, The French Revolution (New York: Henry Holt and Company; London: Williams and Norgate, 1911), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/belloc-french-revolution/",
+        "citeAs": "Hilaire Belloc, The French Revolution. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/belloc-french-revolution/",
+        "url": "https://bibliothecacatholica.com/work/belloc-french-revolution/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "cyprian-on-the-lords-prayer",
+      "editionId": "ia-stcyprianonlords00cypruoft",
+      "title": "On the Lord's Prayer",
+      "author": "Cyprian of Carthage",
+      "language": "English",
+      "edition": "Bibliotheca Catholica edition (London: Society for Promoting Christian Knowledge, 1914)",
+      "contributors": [
+        {
+          "name": "T. Herbert Bindley",
+          "role": "translator"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/stcyprianonlords00cypruoft",
+      "checked": "2026-12-27",
+      "bytes": 91573,
+      "sha256": "557ec86958de83ffbf3e8e59fa22f32ac439abc5588bec5770f4122385d7b42e",
+      "file": "texts/ia-stcyprianonlords00cypruoft.txt",
+      "provenance": "provenance/ia-stcyprianonlords00cypruoft.json",
+      "read": "https://bibliothecacatholica.com/#/read/cyprian-on-the-lords-prayer/ia-stcyprianonlords00cypruoft",
+      "details": "https://bibliothecacatholica.com/work/cyprian-on-the-lords-prayer/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from scans of T. Herbert Bindley, St. Cyprian on the Lord's Prayer (London: Society for Promoting Christian Knowledge; New York: Edwin S. Gorham, 1914), then checked and corrected by Bibliotheca Catholica. Translation by T. Herbert Bindley. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/cyprian-on-the-lords-prayer/",
+        "citeAs": "Cyprian of Carthage, On the Lord's Prayer, trans. T. Herbert Bindley. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/cyprian-on-the-lords-prayer/",
+        "url": "https://bibliothecacatholica.com/work/cyprian-on-the-lords-prayer/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "glories-of-divine-grace",
+      "editionId": "ia-gloriesdivinegra00scheuoft",
+      "title": "The Glories of Divine Grace",
+      "author": "Matthias Joseph Scheeben",
+      "language": "English",
+      "edition": "Bibliotheca Catholica edition (New York: Benziger Brothers, 1886)",
+      "contributors": [
+        {
+          "name": "A Benedictine Monk of St. Meinrad's Abbey",
+          "role": "translator"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/gloriesdivinegra00scheuoft",
+      "checked": "2026-12-28",
+      "bytes": 832455,
+      "sha256": "c6745d816357ef65f0e32f9aaa41d58a11a4c244ccdfd6b06b83831423b620cc",
+      "file": "texts/ia-gloriesdivinegra00scheuoft.txt",
+      "provenance": "provenance/ia-gloriesdivinegra00scheuoft.json",
+      "read": "https://bibliothecacatholica.com/#/read/glories-of-divine-grace/ia-gloriesdivinegra00scheuoft",
+      "details": "https://bibliothecacatholica.com/work/glories-of-divine-grace/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1886 printing (New York, Cincinnati and St. Louis: Benziger Brothers), then checked and corrected by Bibliotheca Catholica. Translation by A Benedictine Monk of St. Meinrad's Abbey. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/glories-of-divine-grace/",
+        "citeAs": "Matthias Joseph Scheeben, The Glories of Divine Grace, trans. A Benedictine Monk of St. Meinrad's Abbey. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/glories-of-divine-grace/",
+        "url": "https://bibliothecacatholica.com/work/glories-of-divine-grace/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "balmes-letters-to-a-sceptic",
+      "editionId": "ia-letterstoascepti00balmuoft-ne",
+      "title": "Letters to a Sceptic on Religious Matters",
+      "author": "Jaime Balmes",
+      "language": "English",
+      "edition": "Bibliotheca Catholica edition (Dublin: William B. Kelly; London: Simpkin, Marshall, & Co., 1875)",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "William M'Donald"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/letterstoascepti00balmuoft",
+      "checked": "2026-12-28",
+      "bytes": 520151,
+      "sha256": "144c544d64578b26fdc973d9315ec929f87ccc1db2d54a33df6faf903d094ffa",
+      "file": "texts/ia-letterstoascepti00balmuoft-ne.txt",
+      "provenance": "provenance/ia-letterstoascepti00balmuoft-ne.json",
+      "read": "https://bibliothecacatholica.com/#/read/balmes-letters-to-a-sceptic/ia-letterstoascepti00balmuoft-ne",
+      "details": "https://bibliothecacatholica.com/work/balmes-letters-to-a-sceptic/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from scans of Jaime Balmes, Letters to a Sceptic on Religious Matters, translated by William M'Donald (Dublin: William B. Kelly; London: Simpkin, Marshall, & Co., 1875), then checked and corrected by Bibliotheca Catholica. Translation by William M'Donald. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/balmes-letters-to-a-sceptic/",
+        "citeAs": "Jaime Balmes, Letters to a Sceptic on Religious Matters, trans. William M'Donald. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/balmes-letters-to-a-sceptic/",
+        "url": "https://bibliothecacatholica.com/work/balmes-letters-to-a-sceptic/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "daniel-voyage-to-the-world-of-cartesius",
+      "editionId": "ia-daniel-cartesius-1692-ne",
+      "title": "A Voyage to the World of Cartesius",
+      "author": "Gabriel Daniel",
+      "language": "English",
+      "edition": "Bibliotheca Catholica edition (London: Thomas Bennet, 1692)",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "T. Taylor"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/bim_early-english-books-1641-1700_a-voyage-to-the-world-of_daniel-gabriel_1692",
+      "checked": "2026-12-28",
+      "bytes": 485141,
+      "sha256": "98134e61fb539ed74ba753aecf4850159266b57f7142484543ed8cc7c3f7f231",
+      "file": "texts/ia-daniel-cartesius-1692-ne.txt",
+      "provenance": "provenance/ia-daniel-cartesius-1692-ne.json",
+      "read": "https://bibliothecacatholica.com/#/read/daniel-voyage-to-the-world-of-cartesius/ia-daniel-cartesius-1692-ne",
+      "details": "https://bibliothecacatholica.com/work/daniel-voyage-to-the-world-of-cartesius/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1692 printing (London: Thomas Bennet), then checked and corrected by Bibliotheca Catholica. Translation by T. Taylor. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/daniel-voyage-to-the-world-of-cartesius/",
+        "citeAs": "Gabriel Daniel, A Voyage to the World of Cartesius, trans. T. Taylor. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/daniel-voyage-to-the-world-of-cartesius/",
+        "url": "https://bibliothecacatholica.com/work/daniel-voyage-to-the-world-of-cartesius/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "treatise-on-purgatory",
+      "editionId": "ia-thetreatiseonpurgatory",
+      "title": "Treatise on Purgatory",
+      "author": "Catherine of Genoa",
+      "language": "English",
+      "edition": "Bibliotheca Catholica edition (London: Burns and Lambert, 1858)",
+      "contributors": [
+        {
+          "role": "preface",
+          "name": "Henry Edward Manning"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/TheTreatiseOnPurgatory",
+      "checked": "2026-12-29",
+      "bytes": 45117,
+      "sha256": "2e9e64b74a25e4b1a01012c126ed49b80b3f047d73eb7507cae78ee3bfacab02",
+      "file": "texts/ia-thetreatiseonpurgatory.txt",
+      "provenance": "provenance/ia-thetreatiseonpurgatory.json",
+      "read": "https://bibliothecacatholica.com/#/read/treatise-on-purgatory/ia-thetreatiseonpurgatory",
+      "details": "https://bibliothecacatholica.com/work/treatise-on-purgatory/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1858 printing (London: Burns and Lambert), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/treatise-on-purgatory/",
+        "citeAs": "Catherine of Genoa, Treatise on Purgatory. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/treatise-on-purgatory/",
+        "url": "https://bibliothecacatholica.com/work/treatise-on-purgatory/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "manual-for-interior-souls",
+      "editionId": "ia-manualforinterio00grouiala",
+      "title": "Manual for Interior Souls",
+      "author": "Jean Nicolas Grou",
+      "language": "English",
+      "edition": "Bibliotheca Catholica edition (London: S. Anselm's Society, 1890, second edition)",
+      "contributors": [
+        {
+          "role": "editor",
+          "name": "J. G. W."
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/manualforinterio00grouiala",
+      "checked": "2026-12-29",
+      "bytes": 650482,
+      "sha256": "42139a867693dcba2d07d663e219f52e7c63263cdd0c2a73dc54a6cf16e7693e",
+      "file": "texts/ia-manualforinterio00grouiala.txt",
+      "provenance": "provenance/ia-manualforinterio00grouiala.json",
+      "read": "https://bibliothecacatholica.com/#/read/manual-for-interior-souls/ia-manualforinterio00grouiala",
+      "details": "https://bibliothecacatholica.com/work/manual-for-interior-souls/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1890 printing (London: S. Anselm's Society), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/manual-for-interior-souls/",
+        "citeAs": "Jean Nicolas Grou, Manual for Interior Souls. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/manual-for-interior-souls/",
+        "url": "https://bibliothecacatholica.com/work/manual-for-interior-souls/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "art-of-dying-well",
+      "editionId": "ia-theartofdyingwel00belluoft",
+      "title": "The Art of Dying Well",
+      "author": "Robert Bellarmine",
+      "language": "English",
+      "edition": "Bibliotheca Catholica edition (London: Richardson and Son, about 1847), first part only",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "John Dalton"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/theartofdyingwel00belluoft",
+      "checked": "2026-12-29",
+      "bytes": 189970,
+      "sha256": "896ce075953ffc18100accf97f5ad398c54410ca0994880554ffca0c84c93faa",
+      "file": "texts/ia-theartofdyingwel00belluoft.txt",
+      "provenance": "provenance/ia-theartofdyingwel00belluoft.json",
+      "read": "https://bibliothecacatholica.com/#/read/art-of-dying-well/ia-theartofdyingwel00belluoft",
+      "details": "https://bibliothecacatholica.com/work/art-of-dying-well/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1847 printing (London: Richardson and Son, about), then checked and corrected by Bibliotheca Catholica. Translation by John Dalton. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/art-of-dying-well/",
+        "citeAs": "Robert Bellarmine, The Art of Dying Well, trans. John Dalton. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/art-of-dying-well/",
+        "url": "https://bibliothecacatholica.com/work/art-of-dying-well/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "cornaeus-ens-rationis",
+      "editionId": "mdz-bsb11207929-ne",
+      "title": "Ens rationis Luthero-Calvinicum",
+      "author": "Melchior Cornaeus, S.J.",
+      "language": "Latin",
+      "edition": "Transcription of the Bavarian State Library scan (Job Hertz, 1659), in Latin",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://www.digitale-sammlungen.de/en/view/bsb11207929",
+      "checked": "2026-12-29",
+      "bytes": 89599,
+      "sha256": "0c8eb121da0492fe19b9a71f73e4040d33032ed84612277f04fcd8314652eebc",
+      "file": "texts/mdz-bsb11207929-ne.txt",
+      "provenance": "provenance/mdz-bsb11207929-ne.json",
+      "read": "https://bibliothecacatholica.com/#/read/cornaeus-ens-rationis/mdz-bsb11207929-ne",
+      "details": "https://bibliothecacatholica.com/work/cornaeus-ens-rationis/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1659 printing (Job Hertz), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/cornaeus-ens-rationis/",
+        "citeAs": "Melchior Cornaeus, S.J., Ens rationis Luthero-Calvinicum. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/cornaeus-ens-rationis/",
+        "url": "https://bibliothecacatholica.com/work/cornaeus-ens-rationis/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "cornaeus-ens-rationis",
+      "editionId": "mdz-bsb11207929-ne-en-r2",
+      "title": "Ens rationis Luthero-Calvinicum",
+      "author": "Melchior Cornaeus, S.J.",
+      "language": "English",
+      "edition": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Melchior Cornaeus, Ens rationis Luthero-Calvinicum (1659)",
+      "contributors": [
+        {
+          "role": "Translator",
+          "name": "Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5)"
+        }
+      ],
+      "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Latin original is in the public domain in the USA.",
+      "source": "https://bibliothecacatholica.com/credits/#tr-mdz-bsb11207929-ne-en-r2",
+      "checked": "2026-12-31",
+      "bytes": 100933,
+      "sha256": "2c4daa74729b9be39fd8aa7ac680880171335fc58b3cdad6ff947dba15f0ce45",
+      "file": "texts/mdz-bsb11207929-ne-en-r2.txt",
+      "provenance": "provenance/mdz-bsb11207929-ne-en-r2.json",
+      "read": "https://bibliothecacatholica.com/#/read/cornaeus-ens-rationis/mdz-bsb11207929-ne-en-r2",
+      "details": "https://bibliothecacatholica.com/work/cornaeus-ens-rationis/",
+      "credit": {
+        "kind": "translation",
+        "text": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. Translated by Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5), from Melchior Cornaeus, S.J., Ens rationis Luthero-Calvinicum (Job Hertz, 1659). This translation is licensed CC BY 4.0: please credit Bibliotheca Catholica, link to this edition, and say if you changed it. The Latin original is in the public domain in the United States.",
+        "line": "Translation by Bibliotheca Catholica, machine-assisted draft, not human-reviewed · CC BY 4.0 · bibliothecacatholica.com/work/cornaeus-ens-rationis/",
+        "citeAs": "Melchior Cornaeus, S.J., Ens rationis Luthero-Calvinicum, English translation by Bibliotheca Catholica (machine-assisted), 2026. https://bibliothecacatholica.com/work/cornaeus-ens-rationis/",
+        "url": "https://bibliothecacatholica.com/work/cornaeus-ens-rationis/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "cornaeus-ens-rationis",
+      "editionId": "mdz-bsb11207929-ne-en",
+      "title": "Ens rationis Luthero-Calvinicum",
+      "author": "Melchior Cornaeus, S.J.",
+      "language": "English",
+      "edition": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Melchior Cornaeus, Ens rationis Luthero-Calvinicum (1659) (retired; replaced by the corrected edition)",
+      "contributors": [
+        {
+          "role": "Translator",
+          "name": "Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5)"
+        }
+      ],
+      "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Latin original is in the public domain in the USA.",
+      "source": "https://bibliothecacatholica.com/credits/#tr-mdz-bsb11207929-ne-en",
+      "checked": "2026-12-29",
+      "bytes": 100648,
+      "sha256": "a9e5adb3ff1832b8e1f3fac68ef1187b48ceab3b044580b47ec4cb54d3bd1375",
+      "file": "texts/mdz-bsb11207929-ne-en.txt",
+      "provenance": "provenance/mdz-bsb11207929-ne-en.json",
+      "read": "https://bibliothecacatholica.com/#/read/cornaeus-ens-rationis/mdz-bsb11207929-ne-en",
+      "details": "https://bibliothecacatholica.com/work/cornaeus-ens-rationis/",
+      "credit": {
+        "kind": "translation",
+        "text": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. Translated by Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5), from Melchior Cornaeus, S.J., Ens rationis Luthero-Calvinicum (Job Hertz, 1659). This translation is licensed CC BY 4.0: please credit Bibliotheca Catholica, link to this edition, and say if you changed it. The Latin original is in the public domain in the United States.",
+        "line": "Translation by Bibliotheca Catholica, machine-assisted draft, not human-reviewed · CC BY 4.0 · bibliothecacatholica.com/work/cornaeus-ens-rationis/",
+        "citeAs": "Melchior Cornaeus, S.J., Ens rationis Luthero-Calvinicum, English translation by Bibliotheca Catholica (machine-assisted), 2026. https://bibliothecacatholica.com/work/cornaeus-ens-rationis/",
+        "url": "https://bibliothecacatholica.com/work/cornaeus-ens-rationis/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "manual-of-catholic-theology-vol-1",
+      "editionId": "ia-manualofcatholic01scheiala",
+      "title": "A Manual of Catholic Theology, Volume I",
+      "author": "Joseph Wilhelm and Thomas B. Scannell, after Matthias Joseph Scheeben",
+      "language": "English",
+      "edition": "Bibliotheca Catholica edition (London: Kegan Paul, Trench, Trübner; New York: Benziger Bros., 1909)",
+      "contributors": [
+        {
+          "name": "Joseph Wilhelm",
+          "role": "author"
+        },
+        {
+          "name": "Thomas B. Scannell",
+          "role": "author"
+        },
+        {
+          "name": "Henry Edward Manning",
+          "role": "preface"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/manualofcatholic01scheiala",
+      "checked": "2026-12-29",
+      "bytes": 1160916,
+      "sha256": "15460846169c595de95a96db32bf879f13eed5955ef4778108461aa47e65b981",
+      "file": "texts/ia-manualofcatholic01scheiala.txt",
+      "provenance": "provenance/ia-manualofcatholic01scheiala.json",
+      "read": "https://bibliothecacatholica.com/#/read/manual-of-catholic-theology-vol-1/ia-manualofcatholic01scheiala",
+      "details": "https://bibliothecacatholica.com/work/manual-of-catholic-theology-vol-1/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from scans of A Manual of Catholic Theology, Based on Scheeben's “Dogmatik,” by Joseph Wilhelm and Thomas B. Scannell, with a preface by Cardinal Manning, Vol. I: The Sources of Theological Knowledge, God, Creation and the Supernatural Order, fourth edition, revised (London: Kegan Paul, Trench, Trübner & Co.; New York, Cincinnati, Chicago: Benziger Bros., 1909), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/manual-of-catholic-theology-vol-1/",
+        "citeAs": "Joseph Wilhelm and Thomas B. Scannell, after Matthias Joseph Scheeben, A Manual of Catholic Theology, Volume I. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/manual-of-catholic-theology-vol-1/",
+        "url": "https://bibliothecacatholica.com/work/manual-of-catholic-theology-vol-1/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "manual-of-catholic-theology-vol-2",
+      "editionId": "ia-manualofcatholic02scheiala",
+      "title": "A Manual of Catholic Theology, Volume II",
+      "author": "Joseph Wilhelm and Thomas B. Scannell, after Matthias Joseph Scheeben",
+      "language": "English",
+      "edition": "Bibliotheca Catholica edition (London: Kegan Paul, Trench, Trübner & Co., 1908)",
+      "contributors": [
+        {
+          "name": "Joseph Wilhelm",
+          "role": "author"
+        },
+        {
+          "name": "Thomas B. Scannell",
+          "role": "author"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/manualofcatholic02scheiala",
+      "checked": "2026-12-30",
+      "bytes": 1208087,
+      "sha256": "98163c0ac1ab4823ec0b2b3efe31df9931f48bac78ad47d37a0251dfeccb5847",
+      "file": "texts/ia-manualofcatholic02scheiala.txt",
+      "provenance": "provenance/ia-manualofcatholic02scheiala.json",
+      "read": "https://bibliothecacatholica.com/#/read/manual-of-catholic-theology-vol-2/ia-manualofcatholic02scheiala",
+      "details": "https://bibliothecacatholica.com/work/manual-of-catholic-theology-vol-2/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1908 printing (London: Kegan Paul, Trench, Trübner & Co.), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/manual-of-catholic-theology-vol-2/",
+        "citeAs": "Joseph Wilhelm and Thomas B. Scannell, after Matthias Joseph Scheeben, A Manual of Catholic Theology, Volume II. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/manual-of-catholic-theology-vol-2/",
+        "url": "https://bibliothecacatholica.com/work/manual-of-catholic-theology-vol-2/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "dolorous-passion-emmerich",
+      "editionId": "ia-thedolorouspassion",
+      "title": "The Dolorous Passion of Our Lord Jesus Christ",
+      "author": "Anne Catherine Emmerich",
+      "language": "English",
+      "edition": "Bibliotheca Catholica edition (London: Burns and Lambert, 1862)",
+      "contributors": [
+        {
+          "role": "preface",
+          "name": "Abbé de Cazalès"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/TheDolorousPassion",
+      "checked": "2026-12-29",
+      "bytes": 703958,
+      "sha256": "73d5d6ef7bf3a485785e7ba8074514a46db5b13ac77b93258136ed23c9c5a686",
+      "file": "texts/ia-thedolorouspassion.txt",
+      "provenance": "provenance/ia-thedolorouspassion.json",
+      "read": "https://bibliothecacatholica.com/#/read/dolorous-passion-emmerich/ia-thedolorouspassion",
+      "details": "https://bibliothecacatholica.com/work/dolorous-passion-emmerich/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1862 printing (London: Burns and Lambert), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/dolorous-passion-emmerich/",
+        "citeAs": "Anne Catherine Emmerich, The Dolorous Passion of Our Lord Jesus Christ. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/dolorous-passion-emmerich/",
+        "url": "https://bibliothecacatholica.com/work/dolorous-passion-emmerich/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "sinners-guide",
+      "editionId": "ia-sinnersguide00luis",
+      "title": "The Sinner's Guide",
+      "author": "Louis of Granada",
+      "language": "English",
+      "edition": "Bibliotheca Catholica edition (Boston: T. B. Noonan & Co., 1885)",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/sinnersguide00luis",
+      "checked": "2026-12-29",
+      "bytes": 716158,
+      "sha256": "dd58199f07462ac3c49ccbde4dc1aedb0c0de76b620799de2fdaaca67e16e09d",
+      "file": "texts/ia-sinnersguide00luis.txt",
+      "provenance": "provenance/ia-sinnersguide00luis.json",
+      "read": "https://bibliothecacatholica.com/#/read/sinners-guide/ia-sinnersguide00luis",
+      "details": "https://bibliothecacatholica.com/work/sinners-guide/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1885 printing (Boston: T. B. Noonan & Co.), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/sinners-guide/",
+        "citeAs": "Louis of Granada, The Sinner's Guide. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/sinners-guide/",
+        "url": "https://bibliothecacatholica.com/work/sinners-guide/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "visits-to-the-most-holy-sacrament",
+      "editionId": "ia-visitstothemosth00liguuoft",
+      "title": "Visits to the Most Holy Sacrament",
+      "author": "Alphonsus Liguori",
+      "language": "English",
+      "edition": "Bibliotheca Catholica edition (New York: The Catholic Publication Society, about 1870)",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "A Catholic clergyman"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/visitstothemosth00liguuoft",
+      "checked": "2026-12-30",
+      "bytes": 345041,
+      "sha256": "0f313f8ae9beedd358b594ea9ad9e2131af0060b8ac41b11b68ef38c656d1dac",
+      "file": "texts/ia-visitstothemosth00liguuoft.txt",
+      "provenance": "provenance/ia-visitstothemosth00liguuoft.json",
+      "read": "https://bibliothecacatholica.com/#/read/visits-to-the-most-holy-sacrament/ia-visitstothemosth00liguuoft",
+      "details": "https://bibliothecacatholica.com/work/visits-to-the-most-holy-sacrament/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1870 printing (New York: The Catholic Publication Society, about), then checked and corrected by Bibliotheca Catholica. Translation by A Catholic clergyman. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/visits-to-the-most-holy-sacrament/",
+        "citeAs": "Alphonsus Liguori, Visits to the Most Holy Sacrament, trans. A Catholic clergyman. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/visits-to-the-most-holy-sacrament/",
+        "url": "https://bibliothecacatholica.com/work/visits-to-the-most-holy-sacrament/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "summa-contra-gentiles-book-1",
+      "editionId": "ia-summacontragenti01thomuoft",
+      "title": "Summa Contra Gentiles, Book I",
+      "author": "Thomas Aquinas",
+      "language": "English",
+      "edition": "Bibliotheca Catholica edition (London: Burns Oates & Washbourne, 1924)",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "English Dominican Fathers"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/summacontragenti01thomuoft",
+      "checked": "2026-12-30",
+      "bytes": 422749,
+      "sha256": "cdb62a12c231a5f58c686d8897f67269f35de4bdc21d8ac6f88a8ae7f7b52507",
+      "file": "texts/ia-summacontragenti01thomuoft.txt",
+      "provenance": "provenance/ia-summacontragenti01thomuoft.json",
+      "read": "https://bibliothecacatholica.com/#/read/summa-contra-gentiles-book-1/ia-summacontragenti01thomuoft",
+      "details": "https://bibliothecacatholica.com/work/summa-contra-gentiles-book-1/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1924 printing (London: Burns Oates & Washbourne), then checked and corrected by Bibliotheca Catholica. Translation by English Dominican Fathers. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/summa-contra-gentiles-book-1/",
+        "citeAs": "Thomas Aquinas, Summa Contra Gentiles, Book I, trans. English Dominican Fathers. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/summa-contra-gentiles-book-1/",
+        "url": "https://bibliothecacatholica.com/work/summa-contra-gentiles-book-1/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "faith-of-our-fathers",
+      "editionId": "ia-thefaithofourfathers",
+      "title": "The Faith of Our Fathers",
+      "author": "James Gibbons",
+      "language": "English",
+      "edition": "Bibliotheca Catholica edition (New York: P. J. Kenedy & Sons, 110th edition)",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/TheFaithOfOurFathers",
+      "checked": "2026-12-30",
+      "bytes": 693638,
+      "sha256": "b9582898f2b558c43538971c48d7ad73e9cdb04a4793365e86d58617863ecf98",
+      "file": "texts/ia-thefaithofourfathers.txt",
+      "provenance": "provenance/ia-thefaithofourfathers.json",
+      "read": "https://bibliothecacatholica.com/#/read/faith-of-our-fathers/ia-thefaithofourfathers",
+      "details": "https://bibliothecacatholica.com/work/faith-of-our-fathers/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from scans of James Gibbons, The Faith of Our Fathers, 110th edition (New York: P. J. Kenedy & Sons, no printing year), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/faith-of-our-fathers/",
+        "citeAs": "James Gibbons, The Faith of Our Fathers. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/faith-of-our-fathers/",
+        "url": "https://bibliothecacatholica.com/work/faith-of-our-fathers/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "excellence-of-the-rosary",
+      "editionId": "ia-theexcellenceoft00frinuoft",
+      "title": "The Excellence of the Rosary",
+      "author": "M. J. Frings",
+      "language": "English",
+      "edition": "Bibliotheca Catholica edition (New York: Joseph F. Wagner, 1912)",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/theexcellenceoft00frinuoft",
+      "checked": "2026-12-30",
+      "bytes": 127437,
+      "sha256": "5701a79dd2b7f50c3c897100a1ea1a53dd31a4d3df61111d5b84aa718c594f34",
+      "file": "texts/ia-theexcellenceoft00frinuoft.txt",
+      "provenance": "provenance/ia-theexcellenceoft00frinuoft.json",
+      "read": "https://bibliothecacatholica.com/#/read/excellence-of-the-rosary/ia-theexcellenceoft00frinuoft",
+      "details": "https://bibliothecacatholica.com/work/excellence-of-the-rosary/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1912 printing (New York: Joseph F. Wagner), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/excellence-of-the-rosary/",
+        "citeAs": "M. J. Frings, The Excellence of the Rosary. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/excellence-of-the-rosary/",
+        "url": "https://bibliothecacatholica.com/work/excellence-of-the-rosary/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "sacrament-of-friendship",
+      "editionId": "ia-sacramentoffrien00schuuoft",
+      "title": "The Sacrament of Friendship",
+      "author": "Henry C. Schuyler",
+      "language": "English",
+      "edition": "Bibliotheca Catholica edition (Philadelphia: Peter Reilly, 1916)",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/sacramentoffrien00schuuoft",
+      "checked": "2026-12-30",
+      "bytes": 189445,
+      "sha256": "7abf370d11e20d73bbbee719f3de6c108725aaff1264b4d9b11fe6d9b86a85ef",
+      "file": "texts/ia-sacramentoffrien00schuuoft.txt",
+      "provenance": "provenance/ia-sacramentoffrien00schuuoft.json",
+      "read": "https://bibliothecacatholica.com/#/read/sacrament-of-friendship/ia-sacramentoffrien00schuuoft",
+      "details": "https://bibliothecacatholica.com/work/sacrament-of-friendship/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1916 printing (Philadelphia: Peter Reilly), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/sacrament-of-friendship/",
+        "citeAs": "Henry C. Schuyler, The Sacrament of Friendship. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/sacrament-of-friendship/",
+        "url": "https://bibliothecacatholica.com/work/sacrament-of-friendship/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "little-book-of-eternal-wisdom",
+      "editionId": "ia-littlebookofeter00seusiala-nb2",
+      "title": "Little Book of Eternal Wisdom",
+      "author": "Henry Suso",
+      "language": "English",
+      "edition": "Bibliotheca Catholica edition (Norwood, London: The Angelus Company, about 1910)",
+      "contributors": [
+        {
+          "role": "foreword",
+          "name": "C. H. McKenna"
+        },
+        {
+          "role": "additional text",
+          "name": "Walter Hilton"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/littlebookofeter00seusiala",
+      "checked": "2026-12-30",
+      "bytes": 249626,
+      "sha256": "a186d7dbc80fd19737f7599ecd851c651ed3b65894becf21e4880c5d31a0597d",
+      "file": "texts/ia-littlebookofeter00seusiala-nb2.txt",
+      "provenance": "provenance/ia-littlebookofeter00seusiala-nb2.json",
+      "read": "https://bibliothecacatholica.com/#/read/little-book-of-eternal-wisdom/ia-littlebookofeter00seusiala-nb2",
+      "details": "https://bibliothecacatholica.com/work/little-book-of-eternal-wisdom/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1910 printing (Norwood, London: The Angelus Company, about), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/little-book-of-eternal-wisdom/",
+        "citeAs": "Henry Suso, Little Book of Eternal Wisdom. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/little-book-of-eternal-wisdom/",
+        "url": "https://bibliothecacatholica.com/work/little-book-of-eternal-wisdom/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "plotinus-nature-of-the-soul-mackenna",
+      "editionId": "ia-onnatureofsoulbe0003plot",
+      "title": "On the Nature of the Soul (the Fourth Ennead)",
+      "author": "Plotinus",
+      "language": "English",
+      "edition": "Bibliotheca Catholica edition (London: The Medici Society, 1924), translated by Stephen MacKenna",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "Stephen MacKenna"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/onnatureofsoulbe0003plot",
+      "checked": "2026-12-30",
+      "bytes": 336162,
+      "sha256": "a5bdd96601c0fbc65d1aacfce0c0cc33fd1ee0717eda1b89e3c52b673523bfce",
+      "file": "texts/ia-onnatureofsoulbe0003plot.txt",
+      "provenance": "provenance/ia-onnatureofsoulbe0003plot.json",
+      "read": "https://bibliothecacatholica.com/#/read/plotinus-nature-of-the-soul-mackenna/ia-onnatureofsoulbe0003plot",
+      "details": "https://bibliothecacatholica.com/work/plotinus-nature-of-the-soul-mackenna/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1924 printing (London: The Medici Society), then checked and corrected by Bibliotheca Catholica. Translation by Stephen MacKenna. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/plotinus-nature-of-the-soul-mackenna/",
+        "citeAs": "Plotinus, On the Nature of the Soul (the Fourth Ennead), trans. Stephen MacKenna. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/plotinus-nature-of-the-soul-mackenna/",
+        "url": "https://bibliothecacatholica.com/work/plotinus-nature-of-the-soul-mackenna/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "marcus-aurelius-meditations",
+      "editionId": "pg-15877",
+      "title": "Meditations",
+      "author": "Marcus Aurelius",
+      "language": "English",
+      "edition": "Project Gutenberg #15877",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "Long, George, 1800-1879"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Project Gutenberg notices retained.",
+      "source": "https://www.gutenberg.org/ebooks/15877",
+      "checked": "2026-12-30",
+      "bytes": 451529,
+      "sha256": "6584df7e90d6035eece30d8028527290bf2508076963ee0376cb41db9cf88d5b",
+      "file": "texts/pg-15877.txt",
+      "provenance": "provenance/pg-15877.json",
+      "read": "https://bibliothecacatholica.com/#/read/marcus-aurelius-meditations/pg-15877",
+      "details": "https://bibliothecacatholica.com/work/marcus-aurelius-meditations/"
+    },
+    {
+      "workId": "plays-of-roswitha",
+      "editionId": "pg-59770",
+      "title": "The Plays of Roswitha",
+      "author": "Hrotsvit of Gandersheim",
+      "language": "English",
+      "edition": "Project Gutenberg #59770",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "St. John, Christopher (Christopher Marie), -1960"
+        },
+        {
+          "role": "introduction",
+          "name": "Gasquet, Francis Aidan"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Project Gutenberg notices retained.",
+      "source": "https://www.gutenberg.org/ebooks/59770",
+      "checked": "2026-12-30",
+      "bytes": 228257,
+      "sha256": "0e26244849cbcbd75c4f214fefa62cb8e6143cfb9143688d71d0d8c5dd0be911",
+      "file": "texts/pg-59770.txt",
+      "provenance": "provenance/pg-59770.json",
+      "read": "https://bibliothecacatholica.com/#/read/plays-of-roswitha/pg-59770",
+      "details": "https://bibliothecacatholica.com/work/plays-of-roswitha/"
+    },
+    {
+      "workId": "on-union-with-god-albert-the-great",
+      "editionId": "ia-onunionwithgod00albeuoft",
+      "title": "On Union with God",
+      "author": "Albert the Great",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (London: R. & T. Washbourne, 1911)",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "A Benedictine of Princethorpe Priory"
+        },
+        {
+          "role": "other",
+          "name": "P. J. Berthier, O.P. (notes)"
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/onunionwithgod00albeuoft",
+      "checked": "2026-12-30",
+      "bytes": 76073,
+      "sha256": "edab9e5f89e82737431f490e51009a2d9ca03362e1f0600288c9248da7521d75",
+      "file": "texts/ia-onunionwithgod00albeuoft.txt",
+      "provenance": "provenance/ia-onunionwithgod00albeuoft.json",
+      "read": "https://bibliothecacatholica.com/#/read/on-union-with-god-albert-the-great/ia-onunionwithgod00albeuoft",
+      "details": "https://bibliothecacatholica.com/work/on-union-with-god-albert-the-great/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1911 printing (London: R. & T. Washbourne), then checked and corrected by Bibliotheca Catholica. Translation by A Benedictine of Princethorpe Priory. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/on-union-with-god-albert-the-great/",
+        "citeAs": "Albert the Great, On Union with God, trans. A Benedictine of Princethorpe Priory. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/on-union-with-god-albert-the-great/",
+        "url": "https://bibliothecacatholica.com/work/on-union-with-god-albert-the-great/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "lemius-catechism-on-modernism",
+      "editionId": "ia-catechismonmoder00lemiuoft",
+      "title": "Catechism on Modernism According to the Encyclical Pascendi Dominici Gregis",
+      "author": "Jean Baptiste Lemius",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (London: R. & T. Washbourne, 1908)",
+      "contributors": [
+        {
+          "role": "translator",
+          "name": "John Fitzpatrick, O.M.I."
+        }
+      ],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/catechismonmoder00lemiuoft",
+      "checked": "2026-12-30",
+      "bytes": 192827,
+      "sha256": "cdbe7782512e27690f8eb197e84f87ca9dec45e14cd034508c47280d52cec12f",
+      "file": "texts/ia-catechismonmoder00lemiuoft.txt",
+      "provenance": "provenance/ia-catechismonmoder00lemiuoft.json",
+      "read": "https://bibliothecacatholica.com/#/read/lemius-catechism-on-modernism/ia-catechismonmoder00lemiuoft",
+      "details": "https://bibliothecacatholica.com/work/lemius-catechism-on-modernism/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1908 printing (London: R. & T. Washbourne), then checked and corrected by Bibliotheca Catholica. Translation by O.M.I. John Fitzpatrick. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/lemius-catechism-on-modernism/",
+        "citeAs": "Jean Baptiste Lemius, Catechism on Modernism According to the Encyclical Pascendi Dominici Gregis, trans. O.M.I. John Fitzpatrick. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/lemius-catechism-on-modernism/",
+        "url": "https://bibliothecacatholica.com/work/lemius-catechism-on-modernism/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "guiney-blessed-edmund-campion",
+      "editionId": "ia-blessededmundcam00guin",
+      "title": "Blessed Edmund Campion",
+      "author": "Louise Imogen Guiney",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (New York: Benziger Brothers, 1908)",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/blessededmundcam00guin",
+      "checked": "2026-12-30",
+      "bytes": 184938,
+      "sha256": "7e3144e7437c7edc7073161ce0d097c90bad47de2e5bde8a3549bc51f00c6858",
+      "file": "texts/ia-blessededmundcam00guin.txt",
+      "provenance": "provenance/ia-blessededmundcam00guin.json",
+      "read": "https://bibliothecacatholica.com/#/read/guiney-blessed-edmund-campion/ia-blessededmundcam00guin",
+      "details": "https://bibliothecacatholica.com/work/guiney-blessed-edmund-campion/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1908 printing (New York: Benziger Brothers), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/guiney-blessed-edmund-campion/",
+        "citeAs": "Louise Imogen Guiney, Blessed Edmund Campion. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/guiney-blessed-edmund-campion/",
+        "url": "https://bibliothecacatholica.com/work/guiney-blessed-edmund-campion/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "mystical-knowledge-of-god-louismet",
+      "editionId": "ia-mysticalknowledg00loui",
+      "title": "The Mystical Knowledge of God",
+      "author": "Savinien Louismet",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (New York: P. J. Kenedy & Sons, 1917)",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/mysticalknowledg00loui",
+      "checked": "2026-12-30",
+      "bytes": 69038,
+      "sha256": "8738d2f53a5c788e2a6dbe1ad8550ce5580f7fc877554b50159f1062e0f8a4c5",
+      "file": "texts/ia-mysticalknowledg00loui.txt",
+      "provenance": "provenance/ia-mysticalknowledg00loui.json",
+      "read": "https://bibliothecacatholica.com/#/read/mystical-knowledge-of-god-louismet/ia-mysticalknowledg00loui",
+      "details": "https://bibliothecacatholica.com/work/mystical-knowledge-of-god-louismet/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from scans of Savinien Louismet, The Mystical Knowledge of God (New York: P. J. Kenedy & Sons; the title page prints no year, the catalogue date is 1917), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/mystical-knowledge-of-god-louismet/",
+        "citeAs": "Savinien Louismet, The Mystical Knowledge of God. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/mystical-knowledge-of-god-louismet/",
+        "url": "https://bibliothecacatholica.com/work/mystical-knowledge-of-god-louismet/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "ye-are-christs-rickaby",
+      "editionId": "ia-yearechrists00rickuoft",
+      "title": "Ye Are Christ's: Eighty-four Considerations for Boys",
+      "author": "Joseph Rickaby",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (London: Burns and Oates, third edition, 1909)",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/yearechrists00rickuoft",
+      "checked": "2026-12-30",
+      "bytes": 267209,
+      "sha256": "e89bcc68469d43a7f8052a800c7a49c964389242370218f0b2983eab843f3aac",
+      "file": "texts/ia-yearechrists00rickuoft.txt",
+      "provenance": "provenance/ia-yearechrists00rickuoft.json",
+      "read": "https://bibliothecacatholica.com/#/read/ye-are-christs-rickaby/ia-yearechrists00rickuoft",
+      "details": "https://bibliothecacatholica.com/work/ye-are-christs-rickaby/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1909 printing (London: Burns and Oates, third edition), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/ye-are-christs-rickaby/",
+        "citeAs": "Joseph Rickaby, Ye Are Christ's: Eighty-four Considerations for Boys. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/ye-are-christs-rickaby/",
+        "url": "https://bibliothecacatholica.com/work/ye-are-christs-rickaby/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "manning-sin-and-its-consequences",
+      "editionId": "ia-a591995600mannuoft",
+      "title": "Sin and Its Consequences",
+      "author": "Henry Edward Manning",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (London: Burns and Oates, second edition, 1874)",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/a591995600mannuoft",
+      "checked": "2026-12-30",
+      "bytes": 308197,
+      "sha256": "47034088d43646d91558d539442fcb918d908a20c4d023b2f9d12925e38d8a1f",
+      "file": "texts/ia-a591995600mannuoft.txt",
+      "provenance": "provenance/ia-a591995600mannuoft.json",
+      "read": "https://bibliothecacatholica.com/#/read/manning-sin-and-its-consequences/ia-a591995600mannuoft",
+      "details": "https://bibliothecacatholica.com/work/manning-sin-and-its-consequences/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1874 printing (London: Burns and Oates), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/manning-sin-and-its-consequences/",
+        "citeAs": "Henry Edward Manning, Sin and Its Consequences. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/manning-sin-and-its-consequences/",
+        "url": "https://bibliothecacatholica.com/work/manning-sin-and-its-consequences/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "manning-four-great-evils-of-the-day",
+      "editionId": "ia-a591664700mannuoft",
+      "title": "The Four Great Evils of the Day",
+      "author": "Henry Edward Manning",
+      "language": "English",
+      "edition": "Transcription of the Internet Archive scan (London: Burns, Oates, and Company, second edition, 1871)",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/a591664700mannuoft",
+      "checked": "2026-12-30",
+      "bytes": 167520,
+      "sha256": "ffdb299826f9632d008e293bc86632dbc74d1e2815a3cf79bee6cb9ea6b42de1",
+      "file": "texts/ia-a591664700mannuoft.txt",
+      "provenance": "provenance/ia-a591664700mannuoft.json",
+      "read": "https://bibliothecacatholica.com/#/read/manning-four-great-evils-of-the-day/ia-a591664700mannuoft",
+      "details": "https://bibliothecacatholica.com/work/manning-four-great-evils-of-the-day/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1871 printing (London: Burns, Oates, and Company), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/manning-four-great-evils-of-the-day/",
+        "citeAs": "Henry Edward Manning, The Four Great Evils of the Day. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/manning-four-great-evils-of-the-day/",
+        "url": "https://bibliothecacatholica.com/work/manning-four-great-evils-of-the-day/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "disciplina-degli-spirituali",
+      "editionId": "ia-disciplinadeglis00cava-ne",
+      "title": "Disciplina degli spirituali",
+      "author": "Domenico Cavalca",
+      "language": "Italian",
+      "edition": "Transcription of the Internet Archive scan (Milan: Giovanni Silvestri, 1838), in Italian",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://archive.org/details/disciplinadeglis00cava",
+      "checked": "2026-12-30",
+      "bytes": 335388,
+      "sha256": "980b2c131852eaa1e49b2c27c4d05adce04f9a1d8bcf4ca6922c9e0277d60d4b",
+      "file": "texts/ia-disciplinadeglis00cava-ne.txt",
+      "provenance": "provenance/ia-disciplinadeglis00cava-ne.json",
+      "read": "https://bibliothecacatholica.com/#/read/disciplina-degli-spirituali/ia-disciplinadeglis00cava-ne",
+      "details": "https://bibliothecacatholica.com/work/disciplina-degli-spirituali/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1838 printing (Milan: Giovanni Silvestri), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/disciplina-degli-spirituali/",
+        "citeAs": "Domenico Cavalca, Disciplina degli spirituali. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/disciplina-degli-spirituali/",
+        "url": "https://bibliothecacatholica.com/work/disciplina-degli-spirituali/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "disciplina-degli-spirituali",
+      "editionId": "ia-disciplinadeglis00cava-ne-en",
+      "title": "Disciplina degli spirituali",
+      "author": "Domenico Cavalca",
+      "language": "English",
+      "edition": "English translation by Bibliotheca Catholica, machine-assisted (2026), from the Disciplina degli spirituali (Milan, 1838)",
+      "contributors": [
+        {
+          "role": "Translator",
+          "name": "Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5 and Claude Fable 5.2)"
+        }
+      ],
+      "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Italian original is in the public domain in the USA.",
+      "source": "https://bibliothecacatholica.com/credits/#tr-ia-disciplinadeglis00cava-ne-en",
+      "checked": "2026-12-30",
+      "bytes": 340596,
+      "sha256": "331e0b3aa0c0155dc6e24feb7f033ddd80f1921c970bf320bcb78caff0ad27ca",
+      "file": "texts/ia-disciplinadeglis00cava-ne-en.txt",
+      "provenance": "provenance/ia-disciplinadeglis00cava-ne-en.json",
+      "read": "https://bibliothecacatholica.com/#/read/disciplina-degli-spirituali/ia-disciplinadeglis00cava-ne-en",
+      "details": "https://bibliothecacatholica.com/work/disciplina-degli-spirituali/",
+      "credit": {
+        "kind": "translation",
+        "text": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. Translated by Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5 and Claude Fable 5.2), from Disciplina degli spirituali col trattato delle trenta stoltizie (Milan: Giovanni Silvestri, 1838). This translation is licensed CC BY 4.0: please credit Bibliotheca Catholica, link to this edition, and say if you changed it. The Italian original is in the public domain in the United States.",
+        "line": "Translation by Bibliotheca Catholica, machine-assisted draft, not human-reviewed · CC BY 4.0 · bibliothecacatholica.com/work/disciplina-degli-spirituali/",
+        "citeAs": "Domenico Cavalca, Disciplina degli spirituali, English translation by Bibliotheca Catholica (machine-assisted), 2026. https://bibliothecacatholica.com/work/disciplina-degli-spirituali/",
+        "url": "https://bibliothecacatholica.com/work/disciplina-degli-spirituali/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "cusa-de-pace-fidei",
+      "editionId": "hab-413-theol-2f-de-pace-fidei-ne",
+      "title": "De pace fidei",
+      "author": "Nicholas of Cusa",
+      "language": "Latin",
+      "edition": "Transcription of the Wolfenbüttel scan (Basel, 1565), in Latin",
+      "contributors": [],
+      "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+      "source": "https://diglib.hab.de/drucke/413-theol-2f/start.htm",
+      "checked": "2026-12-30",
+      "bytes": 73499,
+      "sha256": "e78f9aaf8017f289bcfec21b1f12cf79e72d9d13d54d91687830eb339f4ab3d7",
+      "file": "texts/hab-413-theol-2f-de-pace-fidei-ne.txt",
+      "provenance": "provenance/hab-413-theol-2f-de-pace-fidei-ne.json",
+      "read": "https://bibliothecacatholica.com/#/read/cusa-de-pace-fidei/hab-413-theol-2f-de-pace-fidei-ne",
+      "details": "https://bibliothecacatholica.com/work/cusa-de-pace-fidei/",
+      "credit": {
+        "kind": "ours",
+        "text": "Bibliotheca Catholica edition. Text read from a scan of the 1565 printing (Basel), then checked and corrected by Bibliotheca Catholica. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/cusa-de-pace-fidei/",
+        "citeAs": "Nicholas of Cusa, De pace fidei. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/cusa-de-pace-fidei/",
+        "url": "https://bibliothecacatholica.com/work/cusa-de-pace-fidei/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "cusa-de-pace-fidei",
+      "editionId": "hab-413-theol-2f-de-pace-fidei-ne-en",
+      "title": "De pace fidei",
+      "author": "Nicholas of Cusa",
+      "language": "English",
+      "edition": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Nicholas of Cusa, De pace fidei (Basel, 1565)",
+      "contributors": [
+        {
+          "role": "Translator",
+          "name": "Bibliotheca Catholica (machine-assisted, Claude Fable 5.2)"
+        }
+      ],
+      "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Latin original is in the public domain in the USA.",
+      "source": "https://bibliothecacatholica.com/credits/#tr-hab-413-theol-2f-de-pace-fidei-ne-en",
+      "checked": "2026-12-30",
+      "bytes": 84864,
+      "sha256": "758f22d1258e587fa2309dbf997caf64ffd11ddb56aeb350a88b1b36e98cfea0",
+      "file": "texts/hab-413-theol-2f-de-pace-fidei-ne-en.txt",
+      "provenance": "provenance/hab-413-theol-2f-de-pace-fidei-ne-en.json",
+      "read": "https://bibliothecacatholica.com/#/read/cusa-de-pace-fidei/hab-413-theol-2f-de-pace-fidei-ne-en",
+      "details": "https://bibliothecacatholica.com/work/cusa-de-pace-fidei/",
+      "credit": {
+        "kind": "translation",
+        "text": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. Translated by Bibliotheca Catholica (machine-assisted, Claude Fable 5.2), from Nicholas of Cusa, De pace fidei (Basel, 1565). This translation is licensed CC BY 4.0: please credit Bibliotheca Catholica, link to this edition, and say if you changed it. The Latin original is in the public domain in the United States.",
+        "line": "Translation by Bibliotheca Catholica, machine-assisted draft, not human-reviewed · CC BY 4.0 · bibliothecacatholica.com/work/cusa-de-pace-fidei/",
+        "citeAs": "Nicholas of Cusa, De pace fidei, English translation by Bibliotheca Catholica (machine-assisted), 2026. https://bibliothecacatholica.com/work/cusa-de-pace-fidei/",
+        "url": "https://bibliothecacatholica.com/work/cusa-de-pace-fidei/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "vatican-ii-mbuinga",
+      "editionId": "pl-mbuinga-vatican-ii",
+      "title": "Vatican II: Questionnement et valorisation du Concile pour une Église synodale",
+      "author": "Willy-Pierre Mbuinga Mayunda",
+      "language": "French",
+      "edition": "Peter Lang, Lausanne, 2024 (open-access edition, in French)",
+      "contributors": [
+        {
+          "role": "preface",
+          "name": "Klaus Schatz, S.J."
+        }
+      ],
+      "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). © 2024 Willy-Pierre Mbuinga Mayunda; published by Peter Lang. Outside the U.S., check local copyright rules.",
+      "source": "https://www.peterlang.com/document/1471541",
+      "checked": "2026-12-30",
+      "bytes": 1205253,
+      "sha256": "1bf6af7440b4fa88ab2a0ea6527f9c047908dee126613c6ebb9abd5a8251fadd",
+      "file": "texts/pl-mbuinga-vatican-ii.txt",
+      "provenance": "provenance/pl-mbuinga-vatican-ii.json",
+      "read": "https://bibliothecacatholica.com/#/read/vatican-ii-mbuinga/pl-mbuinga-vatican-ii",
+      "details": "https://bibliothecacatholica.com/work/vatican-ii-mbuinga/",
+      "credit": {
+        "kind": "derived",
+        "text": "Open-access edition, © 2024 Willy-Pierre Mbuinga Mayunda, CC BY 4.0, published by Peter Lang (Lausanne, 2024), DOI 10.3726/b21484. Text as published; no changes. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/vatican-ii-mbuinga/",
+        "citeAs": "Willy-Pierre Mbuinga Mayunda, Vatican II: Questionnement et valorisation du Concile pour une Église synodale. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/vatican-ii-mbuinga/",
+        "url": "https://bibliothecacatholica.com/work/vatican-ii-mbuinga/",
+        "request": "The credit is a request, not a license term. Please keep it with any copy."
+      }
+    },
+    {
+      "workId": "dante-and-aquinas-ryan",
+      "editionId": "up-ryan-dante-and-aquinas",
+      "title": "Dante and Aquinas: A Study of Nature and Grace in the Comedy",
+      "author": "Christopher Ryan",
+      "language": "English",
+      "edition": "Ubiquity Press, London, 2013 (open-access edition)",
+      "contributors": [
+        {
+          "role": "reviser and introduction",
+          "name": "John Took"
+        }
+      ],
+      "rights": "Open license: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Text © 2013 The Estate of Christopher Ryan and John Took; published by Ubiquity Press. The Singleton translations of the Commedia quoted in it are used by permission and are not covered by this license. Outside the U.S., check local copyright rules.",
+      "source": "https://www.ubiquitypress.com/site/books/10.5334/bad/",
+      "checked": "2026-12-30",
+      "bytes": 470253,
+      "sha256": "6ee8cc4b9230e6b10a434b0fd47f75fee0642377c0a5351963b3498a2960ce58",
+      "file": "texts/up-ryan-dante-and-aquinas.txt",
+      "provenance": "provenance/up-ryan-dante-and-aquinas.json",
+      "read": "https://bibliothecacatholica.com/#/read/dante-and-aquinas-ryan/up-ryan-dante-and-aquinas",
+      "details": "https://bibliothecacatholica.com/work/dante-and-aquinas-ryan/",
+      "credit": {
+        "kind": "derived",
+        "text": "Open-access edition, text © 2013 The Estate of Christopher Ryan and John Took, CC BY 3.0, published by Ubiquity Press with University College London Arts and Humanities Publications, DOI 10.5334/bad. Text as published; no changes. Translations (occasionally amended) from the Commedia are from The Divine Comedy, trans. C. S. Singleton, second printing (Princeton, NJ: Princeton University Press, 1970-) by permission. The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.",
+        "line": "Bibliotheca Catholica edition · bibliothecacatholica.com/work/dante-and-aquinas-ryan/",
+        "citeAs": "Christopher Ryan, Dante and Aquinas: A Study of Nature and Grace in the Comedy. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/dante-and-aquinas-ryan/",
+        "url": "https://bibliothecacatholica.com/work/dante-and-aquinas-ryan/",
         "request": "The credit is a request, not a license term. Please keep it with any copy."
       }
     }
